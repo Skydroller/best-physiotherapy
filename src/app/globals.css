@@ -192,6 +192,73 @@ a {
   animation: drift 18s ease-in-out infinite alternate;
 }
 
+.float-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.35rem;
+  height: 3.35rem;
+  border-radius: 999px;
+  color: white;
+  box-shadow: 0 12px 28px rgba(20, 36, 33, 0.22);
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease;
+  animation: float-bob 3.2s ease-in-out infinite;
+}
+
+.float-btn:hover {
+  transform: translateY(-3px) scale(1.04);
+}
+
+.float-btn-whatsapp {
+  background: #1f9e57;
+  animation-delay: 0s;
+}
+
+.float-btn-call {
+  background: var(--accent);
+  animation-delay: 0.35s;
+}
+
+.float-btn-book {
+  background: var(--brand);
+  animation-delay: 0.7s;
+}
+
+.float-tooltip {
+  position: absolute;
+  right: calc(100% + 0.7rem);
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(10, 63, 57, 0.95);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease;
+}
+
+.float-btn:hover .float-tooltip,
+.float-btn:focus-visible .float-tooltip {
+  opacity: 1;
+}
+
+@keyframes float-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -201,7 +268,8 @@ a {
   .reveal-delay-1,
   .reveal-delay-2,
   .reveal-delay-3,
-  .hero-media {
+  .hero-media,
+  .float-btn {
     animation: none !important;
     opacity: 1;
     transform: none;
