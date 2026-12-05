@@ -1,0 +1,8 @@
+:HL["/best-physiotherapy/_next/static/chunks/14j47tnikp_5x.css","style"]
+:HL["/best-physiotherapy/_next/static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/best-physiotherapy/_next/static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/best-physiotherapy/_next/static/media/bc8ed407dc77c57a-s.p.1hey5yyym6mz_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"stroke-paralysis-rehabilitation","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"services","h":262208,"c":"$Q2"}]]
+0:{"b":"Stt769vnjruyV3pYT_DuX","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
