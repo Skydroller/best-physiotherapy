@@ -54,7 +54,7 @@ export default function Header() {
       }`}
     >
       <div className="container flex items-center justify-between gap-3 py-3 md:py-3.5">
-        <Link href="#home" className="group shrink-0" onClick={closeAll}>
+        <Link href="/" className="group shrink-0" onClick={closeAll}>
           <div
             className={`display text-[1.4rem] leading-none md:text-[1.55rem] ${
               scrolled || open ? "text-[var(--brand-deep)]" : "text-white"
@@ -121,7 +121,7 @@ export default function Header() {
             ))}
           </Dropdown>
 
-          <NavLink href="#contact" light={!scrolled}>
+          <NavLink href="/contact-us/" light={!scrolled}>
             Contact
           </NavLink>
         </nav>
