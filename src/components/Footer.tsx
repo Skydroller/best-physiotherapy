@@ -1,0 +1,124 @@
+import Link from "next/link";
+import { site } from "@/lib/site";
+
+const quickLinks = [
+  { href: "#home", label: "Home" },
+  { href: "#about", label: "About Us" },
+  { href: "#services", label: "Our Services" },
+  { href: "#home-visit", label: "Home Physiotherapy" },
+  { href: "#caretaker", label: "Caretaker Services" },
+  { href: "#network", label: "Join Our Network" },
+  { href: "#partnership", label: "Hospital Partnership" },
+  { href: "#contact", label: "Contact Us" },
+];
+
+const serviceLinks = [
+  "Neurological Rehabilitation",
+  "Orthopedic Physiotherapy",
+  "Pediatric Physiotherapy",
+  "Geriatric Physiotherapy",
+  "Home Visit Physiotherapy",
+  "Post-Surgical Rehabilitation",
+];
+
+export default function Footer() {
+  return (
+    <footer className="border-t border-[var(--line)] bg-[var(--brand-deep)] text-white">
+      <div className="container grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
+        <div className="lg:col-span-1">
+          <div className="display text-3xl">{site.shortName}</div>
+          <p className="mt-2 text-sm font-medium text-white/75">
+            Physiotherapy and Rehabilitation Center
+          </p>
+          <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/70">
+            Supporting better movement, improved mobility and accessible
+            rehabilitation care through clinic and home-visit physiotherapy
+            services in Raipur.
+          </p>
+        </div>
+
+        <div>
+          <h3 className="text-sm font-semibold tracking-[0.12em] uppercase text-white/55">
+            Quick Links
+          </h3>
+          <ul className="mt-4 space-y-2">
+            {quickLinks.map((link) => (
+              <li key={link.label}>
+                <Link href={link.href} className="text-sm text-white/80 transition hover:text-white">
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <h3 className="text-sm font-semibold tracking-[0.12em] uppercase text-white/55">
+            Our Services
+          </h3>
+          <ul className="mt-4 space-y-2">
+            {serviceLinks.map((label) => (
+              <li key={label}>
+                <Link href="#services" className="text-sm text-white/80 transition hover:text-white">
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <h3 className="text-sm font-semibold tracking-[0.12em] uppercase text-white/55">
+            Contact
+          </h3>
+          <ul className="mt-4 space-y-3 text-sm text-white/80">
+            <li>
+              <a href={site.phoneHref} className="transition hover:text-white">
+                {site.phone}
+              </a>
+            </li>
+            <li>
+              <a href={site.emailHref} className="break-all transition hover:text-white">
+                {site.email}
+              </a>
+            </li>
+            <li>{site.location}</li>
+          </ul>
+          <div className="mt-5 flex flex-wrap gap-2">
+            <a href={site.phoneHref} className="btn btn-accent !min-h-10 !px-4 !text-sm">
+              Call Now
+            </a>
+            <a
+              href={site.whatsappHref}
+              target="_blank"
+              rel="noreferrer"
+              className="btn !min-h-10 !border-white/25 !bg-white/10 !px-4 !text-sm !text-white hover:!bg-white/20"
+            >
+              WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div className="border-t border-white/10">
+        <div className="container flex flex-col gap-3 py-5 text-xs text-white/55 md:flex-row md:items-center md:justify-between">
+          <p>© 2026 {site.name}. All Rights Reserved.</p>
+          <div className="flex gap-4">
+            <Link href="#disclaimer" className="hover:text-white/80">
+              Privacy Policy
+            </Link>
+            <Link href="#disclaimer" className="hover:text-white/80">
+              Terms & Conditions
+            </Link>
+          </div>
+        </div>
+        <div id="disclaimer" className="container pb-8 text-xs leading-relaxed text-white/45">
+          The information provided on this website is for general informational
+          purposes only and does not replace professional medical consultation,
+          diagnosis or treatment. Physiotherapy services and caretaker
+          availability are subject to assessment, eligibility and confirmation.
+        </div>
+      </div>
+    </footer>
+  );
+}
