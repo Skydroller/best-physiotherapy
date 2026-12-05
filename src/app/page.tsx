@@ -50,9 +50,9 @@ export default function Home() {
               <a href="#appointment" className="btn btn-primary">
                 Book an Appointment
               </a>
-              <a href="#home-visit" className="btn btn-secondary !bg-white/15 !text-white !border-white/30">
+              <Link href="/home-physiotherapy/" className="btn btn-secondary !bg-white/15 !text-white !border-white/30">
                 Book Home Visit
-              </a>
+              </Link>
               <a href={site.phoneHref} className="btn btn-accent">
                 Call Now – {site.phone}
               </a>
@@ -117,9 +117,9 @@ export default function Home() {
               </div>
             </div>
 
-            <a href="#contact" className="btn btn-primary mt-8">
+            <Link href="/about-us/" className="btn btn-primary mt-8">
               Learn More About Us
-            </a>
+            </Link>
           </div>
 
           <div className="relative min-h-[420px] overflow-hidden rounded-[2rem]">
@@ -223,9 +223,9 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            <a href="#appointment" className="btn btn-primary mt-8">
+            <Link href="/home-physiotherapy/" className="btn btn-primary mt-8">
               Book a Home Visit
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -291,14 +291,9 @@ export default function Home() {
                   Looking for a caretaker? Submit your requirements and our team
                   can review your request.
                 </p>
-                <a
-                  href={`${site.whatsappHref}?text=${encodeURIComponent("Hello B.E.S.T, I would like to request a caretaker.")}`}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn btn-primary mt-5 !min-h-11"
-                >
+                <Link href="/caretaker-services/#request" className="btn btn-primary mt-5 !min-h-11">
                   Request a Caretaker
-                </a>
+                </Link>
               </div>
               <div className="panel rounded-2xl p-5">
                 <h3 className="font-semibold text-[var(--brand-deep)]">
@@ -308,14 +303,9 @@ export default function Home() {
                   Looking for work opportunities? Register with B.E.S.T and share
                   your experience, skills and availability.
                 </p>
-                <a
-                  href={`${site.whatsappHref}?text=${encodeURIComponent("Hello B.E.S.T, I would like to apply for caretaker jobs.")}`}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn btn-secondary mt-5 !min-h-11"
-                >
+                <Link href="/caretaker-services/#job" className="btn btn-secondary mt-5 !min-h-11">
                   Apply for Caretaker Jobs
-                </a>
+                </Link>
               </div>
             </div>
           </div>
@@ -339,14 +329,9 @@ export default function Home() {
               location. We welcome applications from eligible BPT and MPT
               professionals.
             </p>
-            <a
-              href={`${site.whatsappHref}?text=${encodeURIComponent("Hello B.E.S.T, I would like to register as a physiotherapist.")}`}
-              target="_blank"
-              rel="noreferrer"
-              className="btn btn-primary mt-8"
-            >
+            <Link href="/join-our-network/" className="btn btn-primary mt-8">
               Register as a Physiotherapist
-            </a>
+            </Link>
           </div>
           <div className="relative min-h-[360px] overflow-hidden rounded-[2rem]">
             <Image
@@ -395,14 +380,9 @@ export default function Home() {
             <p className="mt-4 text-sm text-[var(--ink-soft)]">
               Share your institutional requirements with our team.
             </p>
-            <a
-              href={`${site.whatsappHref}?text=${encodeURIComponent("Hello B.E.S.T, we would like to discuss a hospital partnership.")}`}
-              target="_blank"
-              rel="noreferrer"
-              className="btn btn-primary mt-8"
-            >
+            <Link href="/hospital-partnership/" className="btn btn-primary mt-8">
               Discuss a Partnership
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -488,9 +468,9 @@ export default function Home() {
                   >
                     WhatsApp Us
                   </a>
-                  <a href="#appointment" className="btn btn-primary">
+                  <Link href="/contact-us/" className="btn btn-primary">
                     Send an Enquiry
-                  </a>
+                  </Link>
                 </div>
               </div>
 

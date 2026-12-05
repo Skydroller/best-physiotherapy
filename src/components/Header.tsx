@@ -6,15 +6,17 @@ import { physioServices, site } from "@/lib/site";
 
 const primaryLinks = [
   { href: "/", label: "Home" },
-  { href: "/#about", label: "About" },
-  { href: "/services/home-visit-physiotherapy", label: "Home Visit" },
-  { href: "/#contact", label: "Contact" },
+  { href: "/about-us/", label: "About" },
+  { href: "/home-physiotherapy/", label: "Home Visit" },
+  { href: "/contact-us/", label: "Contact" },
 ];
 
 const moreLinks = [
-  { href: "/#caretaker", label: "Caretaker Services" },
-  { href: "/#network", label: "Join Our Network" },
-  { href: "/#partnership", label: "Hospital Partnership" },
+  { href: "/clinic-services/", label: "Clinic Services" },
+  { href: "/our-team/", label: "Our Team" },
+  { href: "/caretaker-services/", label: "Caretaker Services" },
+  { href: "/join-our-network/", label: "Join Our Network" },
+  { href: "/hospital-partnership/", label: "Hospital Partnership" },
 ];
 
 export default function Header() {
@@ -100,10 +102,6 @@ export default function Header() {
               </Link>
             ))}
           </Dropdown>
-
-          <NavLink href="/services/home-visit-physiotherapy" light={!scrolled}>
-            Home Visit
-          </NavLink>
 
           <Dropdown
             label="More"
