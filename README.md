@@ -23,4 +23,12 @@ npm run build
 
 ## Live site
 
-GitHub Pages: https://skydroller.github.io/best-physiotherapy/
+- Repo: https://github.com/Skydroller/best-physiotherapy
+- Live: https://skydroller.github.io/best-physiotherapy/
+
+The live site is published from the `gh-pages` branch. To republish after local changes:
+
+```bash
+npm run build:pages
+# then publish the contents of /out to the gh-pages branch
+```
