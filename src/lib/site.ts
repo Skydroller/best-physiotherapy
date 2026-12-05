@@ -13,22 +13,24 @@ export const site = {
     "https://www.google.com/maps?q=Raipur,+Chhattisgarh,+India&output=embed",
 };
 
+export { servicePages as physioServicePages } from "./services";
+
 export const physioServices = [
-  "Stroke & Paralysis Rehabilitation",
-  "Back Pain & Sciatica Treatment",
-  "Neck Pain & Cervical Rehabilitation",
-  "Knee Pain & Arthritis Management",
-  "Parkinson's Rehabilitation",
-  "Cerebral Palsy Rehabilitation",
-  "Pediatric Physiotherapy",
-  "Total Knee Replacement (TKR) Rehabilitation",
-  "Hip Replacement Rehabilitation",
-  "ACL & Sports Injury Rehabilitation",
-  "Fracture Rehabilitation",
-  "Frozen Shoulder Treatment",
-  "Neurological Rehabilitation",
-  "Geriatric Physiotherapy",
-  "Home Visit Physiotherapy",
+  { label: "Stroke & Paralysis Rehabilitation", href: "/services/stroke-paralysis-rehabilitation" },
+  { label: "Back Pain & Sciatica Treatment", href: "/services/back-pain-sciatica-treatment" },
+  { label: "Neck Pain & Cervical Rehabilitation", href: "/services/neck-pain-cervical-rehabilitation" },
+  { label: "Knee Pain & Arthritis Management", href: "/services/knee-pain-arthritis-management" },
+  { label: "Parkinson's Rehabilitation", href: "/services/parkinsons-rehabilitation" },
+  { label: "Cerebral Palsy Rehabilitation", href: "/services/cerebral-palsy-rehabilitation" },
+  { label: "Pediatric Physiotherapy", href: "/services/pediatric-physiotherapy" },
+  { label: "Total Knee Replacement (TKR) Rehabilitation", href: "/services/tkr-rehabilitation" },
+  { label: "Hip Replacement Rehabilitation", href: "/services/hip-replacement-rehabilitation" },
+  { label: "ACL & Sports Injury Rehabilitation", href: "/services/acl-sports-injury-rehabilitation" },
+  { label: "Fracture Rehabilitation", href: "/services/fracture-rehabilitation" },
+  { label: "Frozen Shoulder Treatment", href: "/services/frozen-shoulder-treatment" },
+  { label: "Neurological Rehabilitation", href: "/services/neurological-rehabilitation" },
+  { label: "Geriatric Physiotherapy", href: "/services/geriatric-physiotherapy" },
+  { label: "Home Visit Physiotherapy", href: "/services/home-visit-physiotherapy" },
 ] as const;
 
 export const homeVisitServices = [

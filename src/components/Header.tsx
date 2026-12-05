@@ -5,16 +5,16 @@ import { useEffect, useState } from "react";
 import { physioServices, site } from "@/lib/site";
 
 const primaryLinks = [
-  { href: "#home", label: "Home" },
-  { href: "#about", label: "About" },
-  { href: "#home-visit", label: "Home Visit" },
-  { href: "#contact", label: "Contact" },
+  { href: "/", label: "Home" },
+  { href: "/#about", label: "About" },
+  { href: "/services/home-visit-physiotherapy", label: "Home Visit" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 const moreLinks = [
-  { href: "#caretaker", label: "Caretaker Services" },
-  { href: "#network", label: "Join Our Network" },
-  { href: "#partnership", label: "Hospital Partnership" },
+  { href: "/#caretaker", label: "Caretaker Services" },
+  { href: "/#network", label: "Join Our Network" },
+  { href: "/#partnership", label: "Hospital Partnership" },
 ];
 
 export default function Header() {
@@ -82,19 +82,26 @@ export default function Header() {
             setOpen={setOpenPhysio}
             light={!scrolled}
           >
+            <Link
+              href="/services"
+              className="block rounded-xl px-3 py-2 text-sm font-semibold text-[var(--brand)] transition hover:bg-[rgba(15,92,82,0.08)]"
+              onClick={closeAll}
+            >
+              View All Services
+            </Link>
             {physioServices.map((service) => (
               <Link
-                key={service}
-                href="#services"
+                key={service.href}
+                href={service.href}
                 className="block rounded-xl px-3 py-2 text-sm text-[var(--ink-soft)] transition hover:bg-[rgba(15,92,82,0.08)] hover:text-[var(--brand-deep)]"
                 onClick={closeAll}
               >
-                {service}
+                {service.label}
               </Link>
             ))}
           </Dropdown>
 
-          <NavLink href="#home-visit" light={!scrolled}>
+          <NavLink href="/services/home-visit-physiotherapy" light={!scrolled}>
             Home Visit
           </NavLink>
 
@@ -134,9 +141,9 @@ export default function Header() {
           >
             WhatsApp
           </a>
-          <a href="#appointment" className="btn btn-primary !min-h-10 !px-4 !text-sm">
+          <Link href="/#appointment" className="btn btn-primary !min-h-10 !px-4 !text-sm">
             Book Appointment
-          </a>
+          </Link>
         </div>
 
         <button
@@ -189,14 +196,21 @@ export default function Header() {
             </button>
             {openPhysio && (
               <div className="mb-2 ml-2 border-l border-[var(--line)] pl-3">
+                <Link
+                  href="/services"
+                  className="block py-2 text-sm font-semibold text-[var(--brand)]"
+                  onClick={closeAll}
+                >
+                  View All Services
+                </Link>
                 {physioServices.map((service) => (
                   <Link
-                    key={service}
-                    href="#services"
+                    key={service.href}
+                    href={service.href}
                     className="block py-2 text-sm text-[var(--ink-soft)]"
                     onClick={closeAll}
                   >
-                    {service}
+                    {service.label}
                   </Link>
                 ))}
               </div>
@@ -209,9 +223,9 @@ export default function Header() {
             ))}
 
             <div className="mt-3 grid gap-2 pb-4 md:hidden">
-              <a href="#appointment" className="btn btn-primary" onClick={closeAll}>
+              <Link href="/#appointment" className="btn btn-primary" onClick={closeAll}>
                 Book an Appointment
-              </a>
+              </Link>
               <a
                 href={site.whatsappHref}
                 target="_blank"

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import AppointmentForm from "@/components/AppointmentForm";
 import EnquiryForm from "@/components/EnquiryForm";
 import {
@@ -163,19 +164,20 @@ export default function Home() {
 
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {physioServices.map((service) => (
-              <div
-                key={service}
-                className="rounded-2xl border border-[var(--line)] bg-[rgba(247,251,249,0.7)] px-4 py-4 text-[0.95rem] font-medium text-[var(--ink)] transition hover:-translate-y-0.5 hover:border-[rgba(15,92,82,0.28)] hover:bg-white"
+              <Link
+                key={service.href}
+                href={service.href}
+                className="rounded-2xl border border-[var(--line)] bg-[rgba(247,251,249,0.7)] px-4 py-4 text-[0.95rem] font-medium text-[var(--ink)] transition hover:-translate-y-0.5 hover:border-[rgba(15,92,82,0.28)] hover:bg-white hover:text-[var(--brand-deep)]"
               >
-                {service}
-              </div>
+                {service.label}
+              </Link>
             ))}
           </div>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#appointment" className="btn btn-primary">
+            <Link href="/services" className="btn btn-primary">
               Explore All Services
-            </a>
+            </Link>
             <a href="#appointment" className="btn btn-secondary">
               Book a Consultation
             </a>

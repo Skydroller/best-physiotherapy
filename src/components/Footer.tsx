@@ -1,24 +1,24 @@
 import Link from "next/link";
-import { site } from "@/lib/site";
+import { physioServices, site } from "@/lib/site";
 
 const quickLinks = [
-  { href: "#home", label: "Home" },
-  { href: "#about", label: "About Us" },
-  { href: "#services", label: "Our Services" },
-  { href: "#home-visit", label: "Home Physiotherapy" },
-  { href: "#caretaker", label: "Caretaker Services" },
-  { href: "#network", label: "Join Our Network" },
-  { href: "#partnership", label: "Hospital Partnership" },
-  { href: "#contact", label: "Contact Us" },
+  { href: "/", label: "Home" },
+  { href: "/#about", label: "About Us" },
+  { href: "/services", label: "Our Services" },
+  { href: "/services/home-visit-physiotherapy", label: "Home Physiotherapy" },
+  { href: "/#caretaker", label: "Caretaker Services" },
+  { href: "/#network", label: "Join Our Network" },
+  { href: "/#partnership", label: "Hospital Partnership" },
+  { href: "/#contact", label: "Contact Us" },
 ];
 
-const serviceLinks = [
-  "Neurological Rehabilitation",
-  "Orthopedic Physiotherapy",
-  "Pediatric Physiotherapy",
-  "Geriatric Physiotherapy",
-  "Home Visit Physiotherapy",
-  "Post-Surgical Rehabilitation",
+const footerServices = [
+  { label: "Neurological Rehabilitation", href: "/services/neurological-rehabilitation" },
+  { label: "Stroke & Paralysis Rehabilitation", href: "/services/stroke-paralysis-rehabilitation" },
+  { label: "Pediatric Physiotherapy", href: "/services/pediatric-physiotherapy" },
+  { label: "Geriatric Physiotherapy", href: "/services/geriatric-physiotherapy" },
+  { label: "Home Visit Physiotherapy", href: "/services/home-visit-physiotherapy" },
+  { label: "TKR Rehabilitation", href: "/services/tkr-rehabilitation" },
 ];
 
 export default function Footer() {
@@ -57,13 +57,18 @@ export default function Footer() {
             Our Services
           </h3>
           <ul className="mt-4 space-y-2">
-            {serviceLinks.map((label) => (
-              <li key={label}>
-                <Link href="#services" className="text-sm text-white/80 transition hover:text-white">
-                  {label}
+            {footerServices.map((item) => (
+              <li key={item.href}>
+                <Link href={item.href} className="text-sm text-white/80 transition hover:text-white">
+                  {item.label}
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href="/services" className="text-sm font-medium text-white">
+                View all {physioServices.length} services →
+              </Link>
+            </li>
           </ul>
         </div>
 
@@ -104,10 +109,10 @@ export default function Footer() {
         <div className="container flex flex-col gap-3 py-5 text-xs text-white/55 md:flex-row md:items-center md:justify-between">
           <p>© 2026 {site.name}. All Rights Reserved.</p>
           <div className="flex gap-4">
-            <Link href="#disclaimer" className="hover:text-white/80">
+            <Link href="/#disclaimer" className="hover:text-white/80">
               Privacy Policy
             </Link>
-            <Link href="#disclaimer" className="hover:text-white/80">
+            <Link href="/#disclaimer" className="hover:text-white/80">
               Terms & Conditions
             </Link>
           </div>
