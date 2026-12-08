@@ -249,13 +249,12 @@ export default function Home() {
 
       <section id="founder" className="section">
         <div className="container grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-          <div className="relative min-h-[380px] overflow-hidden rounded-[2rem]">
-            <Image
+          <div className="relative mx-auto aspect-[3/4] w-full max-w-md overflow-hidden rounded-[2rem] border border-[var(--line)] bg-white shadow-[0_18px_40px_rgba(28,28,30,0.12)] lg:mx-0">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
               src={images.founder}
-              alt={`${site.founder.name}, physiotherapist`}
-              fill
-              className="object-cover"
-              sizes="(max-width: 1024px) 100vw, 42vw"
+              alt={`Professional headshot of ${site.founder.name}, MPT`}
+              className="h-full w-full object-cover object-top"
             />
           </div>
           <div>

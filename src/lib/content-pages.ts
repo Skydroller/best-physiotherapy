@@ -1,7 +1,7 @@
 export type ContentBlock =
   | { type: "paragraphs"; paragraphs: string[] }
   | { type: "bullets"; heading?: string; items: string[] }
-  | { type: "cards"; heading?: string; cards: { title: string; text: string }[] }
+  | { type: "cards"; heading?: string; cards: { title: string; text: string; image?: string; imageAlt?: string }[] }
   | { type: "steps"; heading?: string; steps: { title: string; text: string }[] }
   | { type: "faq"; heading?: string; items: { question: string; answer: string }[] }
   | { type: "note"; text: string }
@@ -527,6 +527,8 @@ export const contentPages: ContentPage[] = [
               {
                 title: "Dr. Bhuneshwar Patel",
                 text: "Qualification: Master of Physiotherapy (MPT). Dr. Bhuneshwar Patel leads physiotherapy and rehabilitation care at B.E.S.T, supporting patients with assessment-based treatment planning across clinic and home-visit enquiries.",
+                image: "/dr-bhuneshwar-patel.jpg",
+                imageAlt: "Professional headshot of Dr. Bhuneshwar Patel, MPT",
               },
             ],
           },

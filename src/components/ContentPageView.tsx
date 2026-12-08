@@ -75,9 +75,21 @@ function Block({ block }: { block: ContentBlock }) {
           )}
           <div className="grid gap-4 md:grid-cols-2">
             {block.cards.map((card) => (
-              <div key={card.title} className="panel rounded-[1.25rem] p-5">
-                <h3 className="font-semibold text-[var(--brand-deep)]">{card.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[var(--ink-soft)]">{card.text}</p>
+              <div key={card.title} className="panel overflow-hidden rounded-[1.25rem]">
+                {card.image && (
+                  <div className="aspect-[4/5] bg-white">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}${card.image}`}
+                      alt={card.imageAlt || card.title}
+                      className="h-full w-full object-cover object-top"
+                    />
+                  </div>
+                )}
+                <div className="p-5">
+                  <h3 className="font-semibold text-[var(--brand-deep)]">{card.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[var(--ink-soft)]">{card.text}</p>
+                </div>
               </div>
             ))}
           </div>

@@ -28,6 +28,7 @@ export const site = {
     qualification: "Master of Physiotherapy (MPT)",
     role: "Founder & Physiotherapist",
     bio: "Dr. Bhuneshwar Patel leads physiotherapy and rehabilitation care at B.E.S.T, supporting patients with assessment-based treatment planning across clinic and home-visit services in Raipur.",
+    photo: `${basePath}/dr-bhuneshwar-patel.jpg`,
   },
   mapsEmbed:
     "https://www.google.com/maps?q=Raipur,+Chhattisgarh,+India&output=embed",
@@ -156,8 +157,7 @@ export const images = {
     "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1600&q=80",
   clinic:
     "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1600&q=80",
-  founder:
-    "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=1200&q=80",
+  founder: `${basePath}/dr-bhuneshwar-patel.jpg`,
   caretaker:
     "https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=1600&q=80",
   network:
