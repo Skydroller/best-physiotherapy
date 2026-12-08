@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { physioServices, site } from "@/lib/site";
 
@@ -30,7 +29,8 @@ export default function Footer() {
       <div className="container grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
         <div className="lg:col-span-1">
           <div className="inline-flex rounded-xl bg-white px-3 py-2">
-            <Image
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
               src={site.logo}
               alt={`${site.legalName} logo`}
               width={200}

@@ -1,3 +1,5 @@
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 export const site = {
   name: "B.E.S.T Physiotherapy and Rehabilitation Center",
   shortName: "B.E.S.T",
@@ -10,7 +12,7 @@ export const site = {
   email: "bhuneshwarpatel1998@gmail.com",
   emailHref: "mailto:bhuneshwarpatel1998@gmail.com",
   location: "Raipur, Chhattisgarh, India",
-  logo: "/logo.jpg",
+  logo: `${basePath}/logo.jpg`,
   founder: {
     name: "Dr. Bhuneshwar Patel",
     qualification: "Master of Physiotherapy (MPT)",

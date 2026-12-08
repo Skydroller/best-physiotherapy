@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { physioServices, site } from "@/lib/site";
@@ -57,12 +56,12 @@ export default function Header() {
       <div className="container flex items-center justify-between gap-3 py-2.5 md:py-3">
         <Link href="/" className="group shrink-0" onClick={closeAll}>
           <span className="inline-flex items-center rounded-xl bg-white px-2 py-1 shadow-sm">
-            <Image
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
               src={site.logo}
               alt={`${site.shortName} Physio Private Limited logo`}
               width={220}
               height={110}
-              priority
               className="h-11 w-auto object-contain md:h-14"
             />
           </span>
