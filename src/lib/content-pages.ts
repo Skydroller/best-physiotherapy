@@ -395,7 +395,7 @@ export const contentPages: ContentPage[] = [
             type: "paragraphs",
             paragraphs: [
               "B.E.S.T Physiotherapy and Rehabilitation Center is a physiotherapy and rehabilitation service based in Raipur, Chhattisgarh.",
-              "We aim to support individuals experiencing pain, injuries, mobility challenges and recovery-related difficulties through appropriate physiotherapy and rehabilitation services.",
+              "Led by Dr. Bhuneshwar Patel, Master of Physiotherapy (MPT), we aim to support individuals experiencing pain, injuries, mobility challenges and recovery-related difficulties through appropriate physiotherapy and rehabilitation services.",
               "We understand that every patient's condition and recovery journey is different. Our approach focuses on understanding individual requirements and providing suitable rehabilitation guidance.",
             ],
           },
@@ -518,13 +518,27 @@ export const contentPages: ContentPage[] = [
           {
             type: "paragraphs",
             paragraphs: [
-              "Verified physiotherapist profiles will be published here with confirmed qualifications, experience, specializations and registration details.",
-              "We only publish team information that has been verified, so patients can trust the professionals supporting their rehabilitation.",
+              "At B.E.S.T Physiotherapy and Rehabilitation Center, our clinical leadership is focused on patient-centred physiotherapy and rehabilitation care in Raipur.",
             ],
           },
           {
-            type: "note",
-            text: "Team member names, qualifications, experience and photographs will be added once verified details are available.",
+            type: "cards",
+            cards: [
+              {
+                title: "Dr. Bhuneshwar Patel",
+                text: "Qualification: Master of Physiotherapy (MPT). Dr. Bhuneshwar Patel leads physiotherapy and rehabilitation care at B.E.S.T, supporting patients with assessment-based treatment planning across clinic and home-visit enquiries.",
+              },
+            ],
+          },
+          {
+            type: "bullets",
+            heading: "Profile highlights",
+            items: [
+              "Name: Dr. Bhuneshwar Patel",
+              "Qualification: Master of Physiotherapy (MPT)",
+              "Role: Physiotherapist, B.E.S.T Physio Private Limited",
+              "Focus: Patient-focused rehabilitation and mobility care",
+            ],
           },
         ],
       },

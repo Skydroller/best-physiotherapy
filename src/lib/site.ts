@@ -11,6 +11,10 @@ export const site = {
   emailHref: "mailto:bhuneshwarpatel1998@gmail.com",
   location: "Raipur, Chhattisgarh, India",
   logo: "/logo.jpg",
+  founder: {
+    name: "Dr. Bhuneshwar Patel",
+    qualification: "Master of Physiotherapy (MPT)",
+  },
   mapsEmbed:
     "https://www.google.com/maps?q=Raipur,+Chhattisgarh,+India&output=embed",
 };
