@@ -3,11 +3,11 @@ import Link from "next/link";
 import AppointmentForm from "@/components/AppointmentForm";
 import EnquiryForm from "@/components/EnquiryForm";
 import {
+  featuredServices,
   homeVisitServices,
   images,
-  partnershipServices,
-  physioServices,
   site,
+  testimonials,
   whyChoose,
 } from "@/lib/site";
 
@@ -24,37 +24,33 @@ export default function Home() {
             className="hero-media object-cover"
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(0,74,0,0.82)_0%,rgba(0,74,0,0.55)_42%,rgba(0,74,0,0.28)_100%)]" />
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(31,138,122,0.28),transparent_45%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(22,22,24,0.88)_0%,rgba(22,22,24,0.62)_48%,rgba(22,22,24,0.35)_100%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_18%_18%,rgba(230,0,0,0.22),transparent_42%)]" />
         </div>
 
         <div className="container relative flex min-h-[100svh] flex-col justify-end pb-16 pt-28 md:justify-center md:pb-24 md:pt-32">
           <div className="max-w-3xl text-white">
-            <p className="reveal text-sm font-semibold tracking-[0.22em] uppercase text-[#d9f0d9]">
-              {site.shortName} Physiotherapy
-            </p>
-            <h1 className="reveal reveal-delay-1 display mt-4 text-[clamp(2.6rem,8vw,5.4rem)] text-white">
-              {site.tagline}
+            <h1 className="reveal display text-[clamp(2.4rem,7vw,4.6rem)] text-white">
+              {site.headline}
             </h1>
-            <p className="reveal reveal-delay-2 mt-5 max-w-xl text-lg leading-relaxed text-white/85 md:text-xl">
-              Professional Physiotherapy & Rehabilitation Services in Raipur.
+            <p className="reveal reveal-delay-1 mt-5 max-w-2xl text-lg leading-relaxed text-white/88 md:text-xl">
+              {site.subheadline}
             </p>
-            <p className="reveal reveal-delay-2 mt-4 max-w-2xl text-base leading-relaxed text-white/75">
-              At {site.name}, we focus on helping individuals improve mobility,
-              manage pain, regain strength and work towards better physical
-              independence through professional physiotherapy and rehabilitation
-              care. Whether you need treatment at our clinic or physiotherapy at
-              home, we are here to support your rehabilitation journey.
+            <p className="reveal reveal-delay-2 mt-4 text-base font-medium tracking-wide text-[#ffb3b3] md:text-lg">
+              {site.tagline}
             </p>
             <div className="reveal reveal-delay-3 mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <a href="#appointment" className="btn btn-primary">
-                Book an Appointment
+                Book Clinic Appointment
               </a>
-              <Link href="/home-physiotherapy/" className="btn btn-secondary !bg-white/15 !text-white !border-white/30">
+              <Link
+                href="/home-physiotherapy/"
+                className="btn btn-secondary !border-white/35 !bg-white/15 !text-white hover:!bg-white/25"
+              >
                 Book Home Visit
               </Link>
               <a href={site.phoneHref} className="btn btn-accent">
-                Call Now – {site.phone}
+                Call Now
               </a>
             </div>
           </div>
@@ -64,59 +60,31 @@ export default function Home() {
       <section id="about" className="section">
         <div className="container grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr]">
           <div>
-            <p className="eyebrow">About Us</p>
+            <p className="eyebrow">Introduction</p>
             <h2 className="display text-[clamp(2rem,4vw,3.4rem)] text-[var(--brand-deep)]">
-              About {site.name}
+              About {site.shortName}
             </h2>
             <p className="mt-3 text-xl text-[var(--ink-soft)]">
               Helping You Move Better, Live Better.
             </p>
             <div className="mt-6 space-y-4 text-[var(--ink-soft)] leading-relaxed">
               <p>
-                {site.name} is a physiotherapy and rehabilitation care center
-                based in Raipur, Chhattisgarh, dedicated to supporting individuals
-                in improving their movement, physical strength and overall
-                mobility.
+                {site.name} is a physiotherapy and rehabilitation care center in
+                Raipur, Chhattisgarh, dedicated to improving mobility, managing
+                pain, rebuilding strength and supporting physical independence.
               </p>
               <p>
-                We understand that every patient has different physical needs and
-                recovery goals. Our approach focuses on understanding individual
-                conditions and providing appropriate physiotherapy and
-                rehabilitation support.
+                Whether you need clinic-based treatment or physiotherapy at home,
+                our team focuses on understanding your condition and guiding a
+                clear rehabilitation journey.
               </p>
               <p>
-                From neurological rehabilitation and orthopedic conditions to
-                pediatric physiotherapy, post-surgical rehabilitation and home
-                physiotherapy services, we aim to make professional
-                rehabilitation care accessible to individuals who need it.
-              </p>
-              <p>
-                We also provide caretaker service requests and work opportunities
-                for caretakers, connect physiotherapists through our professional
-                network, and offer physiotherapy staffing and support
-                opportunities for hospitals and healthcare institutions.
+                From neurological and orthopaedic care to paediatric,
+                post-surgical and geriatric physiotherapy, we aim to make
+                professional rehabilitation accessible for individuals and
+                families across Raipur.
               </p>
             </div>
-
-            <div className="mt-8 grid gap-4 md:grid-cols-2">
-              <div className="panel rounded-2xl p-5">
-                <h3 className="font-semibold text-[var(--brand)]">Our Mission</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[var(--ink-soft)]">
-                  To make physiotherapy and rehabilitation services more
-                  accessible while supporting individuals in their journey
-                  towards improved mobility, independence and quality of life.
-                </p>
-              </div>
-              <div className="panel rounded-2xl p-5">
-                <h3 className="font-semibold text-[var(--brand)]">Our Vision</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[var(--ink-soft)]">
-                  To build a trusted physiotherapy and rehabilitation network
-                  that connects patients, healthcare professionals, caretakers
-                  and hospitals through accessible and responsible care services.
-                </p>
-              </div>
-            </div>
-
             <Link href="/about-us/" className="btn btn-primary mt-8">
               Learn More About Us
             </Link>
@@ -134,98 +102,121 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="services" className="section-tight">
+      <section id="care-options" className="section-tight">
         <div className="container">
           <div className="max-w-3xl">
             <p className="eyebrow">Care Options</p>
             <h2 className="display text-[clamp(2rem,4vw,3.3rem)] text-[var(--brand-deep)]">
-              Our Physiotherapy Services
+              Clinic and Home Visit Services
             </h2>
-            <p className="mt-3 text-xl text-[var(--ink-soft)]">
-              Comprehensive Physiotherapy & Rehabilitation Care.
-            </p>
             <p className="lead mt-4">
-              We offer physiotherapy and rehabilitation services for different
-              age groups and physical conditions, with clinic-based and
-              home-visit care options.
+              Choose the setting that suits your recovery needs — professional
+              clinic care or convenient physiotherapy at home.
             </p>
           </div>
 
-          <div className="mt-8 relative mb-8 h-56 overflow-hidden rounded-[1.75rem] md:h-72">
-            <Image
-              src={images.service}
-              alt="Active physiotherapy and mobility training"
-              fill
-              className="object-cover"
-              sizes="100vw"
-            />
-            <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(0,74,0,0.55),transparent)]" />
+          <div className="mt-10 grid gap-6 lg:grid-cols-2">
+            <div className="panel overflow-hidden rounded-[1.75rem]">
+              <div className="relative h-52">
+                <Image
+                  src={images.clinic}
+                  alt="Clinic physiotherapy and mobility training"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                />
+              </div>
+              <div className="p-6">
+                <h3 className="text-xl font-semibold text-[var(--brand-deep)]">
+                  Clinic Physiotherapy
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-[var(--ink-soft)]">
+                  Assessment-based physiotherapy and rehabilitation at our
+                  centre for pain management, mobility training and recovery
+                  support.
+                </p>
+                <a href="#appointment" className="btn btn-primary mt-6 !min-h-11">
+                  Book Clinic Appointment
+                </a>
+              </div>
+            </div>
+
+            <div className="panel overflow-hidden rounded-[1.75rem]">
+              <div className="relative h-52">
+                <Image
+                  src={images.homeVisit}
+                  alt="Home physiotherapy visit for recovery support"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                />
+              </div>
+              <div className="p-6">
+                <h3 className="text-xl font-semibold text-[var(--brand-deep)]">
+                  Home Visit Physiotherapy
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-[var(--ink-soft)]">
+                  Professional home care for neurological, orthopaedic, elderly
+                  and post-operative patients who prefer treatment at home.
+                </p>
+                <ul className="mt-4 space-y-1.5 text-sm text-[var(--ink-soft)]">
+                  {homeVisitServices.slice(0, 4).map((item) => (
+                    <li key={item} className="flex items-start gap-2">
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent)]" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+                <Link href="/home-physiotherapy/" className="btn btn-secondary mt-6 !min-h-11">
+                  Book Home Visit
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" className="section">
+        <div className="container">
+          <div className="max-w-3xl">
+            <p className="eyebrow">Featured Treatments</p>
+            <h2 className="display text-[clamp(2rem,4vw,3.3rem)] text-[var(--brand-deep)]">
+              Featured Treatment Services
+            </h2>
+            <p className="lead mt-4">
+              Explore key physiotherapy and rehabilitation services designed for
+              different ages, conditions and recovery goals.
+            </p>
           </div>
 
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {physioServices.map((service) => (
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {featuredServices.map((service) => (
               <Link
                 key={service.href}
                 href={service.href}
-                className="rounded-2xl border border-[var(--line)] bg-[rgba(247,251,249,0.7)] px-4 py-4 text-[0.95rem] font-medium text-[var(--ink)] transition hover:-translate-y-0.5 hover:border-[rgba(0,104,0,0.28)] hover:bg-white hover:text-[var(--brand-deep)]"
+                className="panel rounded-[1.5rem] p-6 transition hover:-translate-y-0.5 hover:border-[rgba(230,0,0,0.25)]"
               >
-                {service.label}
+                <h3 className="text-lg font-semibold text-[var(--ink)]">{service.label}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[var(--ink-soft)]">{service.text}</p>
+                <span className="mt-4 inline-block text-sm font-semibold text-[var(--accent)]">
+                  View service →
+                </span>
               </Link>
             ))}
           </div>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/services" className="btn btn-primary">
+            <Link href="/services/" className="btn btn-primary">
               Explore All Services
             </Link>
-            <a href="#appointment" className="btn btn-secondary">
-              Book a Consultation
+            <a
+              href={site.whatsappHref}
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn-secondary"
+            >
+              WhatsApp Us
             </a>
-          </div>
-        </div>
-      </section>
-
-      <section id="home-visit" className="section">
-        <div className="container grid items-center gap-10 lg:grid-cols-2">
-          <div className="relative order-2 min-h-[380px] overflow-hidden rounded-[2rem] lg:order-1">
-            <Image
-              src={images.homeVisit}
-              alt="Home physiotherapy visit for recovery support"
-              fill
-              className="object-cover"
-              sizes="(max-width: 1024px) 100vw, 48vw"
-            />
-          </div>
-          <div className="order-1 lg:order-2">
-            <p className="eyebrow">Home Care</p>
-            <h2 className="display text-[clamp(2rem,4vw,3.2rem)] text-[var(--brand-deep)]">
-              Professional Physiotherapy at Your Home
-            </h2>
-            <p className="mt-3 text-xl text-[var(--ink-soft)]">
-              Quality Rehabilitation Care, Right at Your Doorstep.
-            </p>
-            <p className="mt-5 leading-relaxed text-[var(--ink-soft)]">
-              Visiting a clinic may not always be convenient, especially for
-              elderly individuals, post-surgical patients and people with
-              mobility challenges.
-            </p>
-            <p className="mt-4 leading-relaxed text-[var(--ink-soft)]">
-              B.E.S.T Physiotherapy offers home-visit physiotherapy enquiry and
-              booking services in selected areas of Raipur. Get in touch with us
-              to discuss your condition, location and preferred appointment
-              schedule.
-            </p>
-            <ul className="mt-6 space-y-2">
-              {homeVisitServices.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-[var(--ink)]">
-                  <span className="mt-2 h-1.5 w-1.5 rounded-full bg-[var(--brand-soft)]" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-            <Link href="/home-physiotherapy/" className="btn btn-primary mt-8">
-              Book a Home Visit
-            </Link>
           </div>
         </div>
       </section>
@@ -235,17 +226,17 @@ export default function Home() {
           <div className="max-w-3xl">
             <p className="eyebrow">Why B.E.S.T</p>
             <h2 className="display text-[clamp(2rem,4vw,3.2rem)] text-[var(--brand-deep)]">
-              Why Choose B.E.S.T Physiotherapy?
+              Why Choose B.E.S.T?
             </h2>
             <p className="lead mt-4">
-              We believe that rehabilitation should focus on individual needs,
-              appropriate care and consistent support.
+              Rehabilitation focused on individual needs, accessible care options
+              and consistent support throughout recovery.
             </p>
           </div>
           <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {whyChoose.map((item, index) => (
               <div key={item.title} className="panel rounded-[1.5rem] p-6">
-                <div className="display text-3xl text-[var(--brand-soft)]">
+                <div className="display text-3xl text-[var(--accent)]">
                   {String(index + 1).padStart(2, "0")}
                 </div>
                 <h3 className="mt-3 text-lg font-semibold text-[var(--ink)]">{item.title}</h3>
@@ -256,132 +247,100 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="caretaker" className="section">
-        <div className="container grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-          <div className="relative min-h-[360px] overflow-hidden rounded-[2rem]">
+      <section id="founder" className="section">
+        <div className="container grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr]">
+          <div className="relative min-h-[380px] overflow-hidden rounded-[2rem]">
             <Image
-              src={images.caretaker}
-              alt="Caretaker supporting an elderly person"
+              src={images.founder}
+              alt={`${site.founder.name}, physiotherapist`}
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 42vw"
             />
           </div>
           <div>
-            <p className="eyebrow">Support Network</p>
+            <p className="eyebrow">Founder</p>
             <h2 className="display text-[clamp(2rem,4vw,3.2rem)] text-[var(--brand-deep)]">
-              Caretaker Services – Care That Matters
+              {site.founder.name}
             </h2>
-            <p className="mt-3 text-xl text-[var(--ink-soft)]">
-              Finding the Right Care Support Made Easier.
+            <p className="mt-3 text-lg font-medium text-[var(--accent)]">
+              {site.founder.qualification}
             </p>
-            <p className="mt-5 leading-relaxed text-[var(--ink-soft)]">
-              We help families submit requests for caretaker support based on
-              their individual requirements. Whether you need assistance for an
-              elderly family member, daily living support, companionship or
-              mobility assistance, you can share your requirements with our team.
-            </p>
-
-            <div className="mt-8 grid gap-4 md:grid-cols-2">
-              <div className="panel rounded-2xl p-5">
-                <h3 className="font-semibold text-[var(--brand-deep)]">
-                  For Families – Request a Caretaker
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-[var(--ink-soft)]">
-                  Looking for a caretaker? Submit your requirements and our team
-                  can review your request.
-                </p>
-                <Link href="/caretaker-services/#request" className="btn btn-primary mt-5 !min-h-11">
-                  Request a Caretaker
-                </Link>
-              </div>
-              <div className="panel rounded-2xl p-5">
-                <h3 className="font-semibold text-[var(--brand-deep)]">
-                  For Caretakers – Find Work Opportunities
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-[var(--ink-soft)]">
-                  Looking for work opportunities? Register with B.E.S.T and share
-                  your experience, skills and availability.
-                </p>
-                <Link href="/caretaker-services/#job" className="btn btn-secondary mt-5 !min-h-11">
-                  Apply for Caretaker Jobs
-                </Link>
-              </div>
+            <p className="mt-1 text-[var(--ink-soft)]">{site.founder.role}</p>
+            <p className="mt-5 leading-relaxed text-[var(--ink-soft)]">{site.founder.bio}</p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link href="/our-team/" className="btn btn-primary">
+                Meet Our Team
+              </Link>
+              <a href={site.whatsappHref} target="_blank" rel="noreferrer" className="btn btn-secondary">
+                WhatsApp Enquiry
+              </a>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="network" className="section-tight">
-        <div className="container grid items-center gap-10 lg:grid-cols-2">
-          <div>
-            <p className="eyebrow">Professionals</p>
+      <section id="reviews" className="section-tight">
+        <div className="container">
+          <div className="max-w-3xl">
+            <p className="eyebrow">Patient Feedback</p>
             <h2 className="display text-[clamp(2rem,4vw,3.2rem)] text-[var(--brand-deep)]">
-              Join the B.E.S.T Physiotherapist Network
+              Patient Testimonials
             </h2>
-            <p className="mt-3 text-xl text-[var(--ink-soft)]">
-              Grow Your Professional Opportunities With Us.
+            <p className="lead mt-4">
+              Families choose B.E.S.T for clear communication, practical
+              rehabilitation support and convenient clinic or home-visit care.
             </p>
-            <p className="mt-5 leading-relaxed text-[var(--ink-soft)]">
-              Are you a qualified physiotherapist looking to connect with new
-              professional opportunities? Join the B.E.S.T network by submitting
-              your qualifications, experience, specialization and service
-              location. We welcome applications from eligible BPT and MPT
-              professionals.
-            </p>
-            <Link href="/join-our-network/" className="btn btn-primary mt-8">
-              Register as a Physiotherapist
-            </Link>
           </div>
-          <div className="relative min-h-[360px] overflow-hidden rounded-[2rem]">
-            <Image
-              src={images.network}
-              alt="Physiotherapy professionals collaborating"
-              fill
-              className="object-cover"
-              sizes="(max-width: 1024px) 100vw, 48vw"
-            />
+
+          <div className="mt-10 grid gap-4 md:grid-cols-3">
+            {testimonials.map((item) => (
+              <blockquote key={item.attribution} className="panel rounded-[1.5rem] p-6">
+                <p className="text-[var(--ink)] leading-relaxed">&ldquo;{item.quote}&rdquo;</p>
+                <footer className="mt-4 text-sm font-medium text-[var(--ink-soft)]">
+                  — {item.attribution}
+                </footer>
+              </blockquote>
+            ))}
           </div>
+
+          <a
+            href={site.googleReviews}
+            target="_blank"
+            rel="noreferrer"
+            className="btn btn-secondary mt-8"
+          >
+            Read & Share Google Reviews
+          </a>
         </div>
       </section>
 
-      <section id="partnership" className="section">
-        <div className="container grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr]">
-          <div className="relative min-h-[360px] overflow-hidden rounded-[2rem]">
-            <Image
-              src={images.hospital}
-              alt="Hospital corridor representing healthcare partnerships"
-              fill
-              className="object-cover"
-              sizes="(max-width: 1024px) 100vw, 48vw"
-            />
-          </div>
-          <div>
-            <p className="eyebrow">Institutions</p>
-            <h2 className="display text-[clamp(2rem,4vw,3.2rem)] text-[var(--brand-deep)]">
-              Hospital & Healthcare Partnerships
+      <section id="more" className="section">
+        <div className="container">
+          <div className="max-w-3xl">
+            <p className="eyebrow">Also Available</p>
+            <h2 className="display text-[clamp(2rem,4vw,3rem)] text-[var(--brand-deep)]">
+              More Ways We Support Care
             </h2>
-            <p className="mt-3 text-xl text-[var(--ink-soft)]">
-              Reliable Physiotherapy Staffing and Rehabilitation Support.
-            </p>
-            <p className="mt-5 leading-relaxed text-[var(--ink-soft)]">
-              B.E.S.T welcomes partnership enquiries from hospitals, healthcare
-              centers and medical institutions looking for physiotherapy staffing
-              and rehabilitation support.
-            </p>
-            <ul className="mt-6 space-y-2">
-              {partnershipServices.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-[var(--ink)]">
-                  <span className="mt-2 h-1.5 w-1.5 rounded-full bg-[var(--accent)]" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-            <p className="mt-4 text-sm text-[var(--ink-soft)]">
-              Share your institutional requirements with our team.
-            </p>
-            <Link href="/hospital-partnership/" className="btn btn-primary mt-8">
-              Discuss a Partnership
+          </div>
+          <div className="mt-8 grid gap-4 md:grid-cols-3">
+            <Link href="/caretaker-services/" className="panel rounded-[1.5rem] p-6 transition hover:-translate-y-0.5">
+              <h3 className="font-semibold text-[var(--brand-deep)]">Caretaker Services</h3>
+              <p className="mt-2 text-sm text-[var(--ink-soft)]">
+                Request caretaker support or register for care work opportunities.
+              </p>
+            </Link>
+            <Link href="/join-our-network/" className="panel rounded-[1.5rem] p-6 transition hover:-translate-y-0.5">
+              <h3 className="font-semibold text-[var(--brand-deep)]">Join Our Network</h3>
+              <p className="mt-2 text-sm text-[var(--ink-soft)]">
+                Physiotherapists can register to connect with professional opportunities.
+              </p>
+            </Link>
+            <Link href="/hospital-partnership/" className="panel rounded-[1.5rem] p-6 transition hover:-translate-y-0.5">
+              <h3 className="font-semibold text-[var(--brand-deep)]">Hospital Partnership</h3>
+              <p className="mt-2 text-sm text-[var(--ink-soft)]">
+                Institutional staffing and rehabilitation partnership enquiries.
+              </p>
             </Link>
           </div>
         </div>
@@ -395,14 +354,13 @@ export default function Home() {
               Book Your Physiotherapy Appointment
             </h2>
             <p className="lead mt-4">
-              Get in touch with our team to discuss your physiotherapy
-              requirements and appointment preferences. Submitted requests are
-              reviewed by the clinic for manual confirmation.
+              Submit an enquiry for a clinic appointment or home visit. Our team
+              reviews each request and confirms availability manually.
             </p>
             <div className="mt-8 space-y-3 text-sm text-[var(--ink-soft)]">
               <p>
                 Phone:{" "}
-                <a href={site.phoneHref} className="font-medium text-[var(--brand)]">
+                <a href={site.phoneHref} className="font-medium text-[var(--accent)]">
                   {site.phone}
                 </a>
               </p>
@@ -412,11 +370,12 @@ export default function Home() {
                   href={site.whatsappHref}
                   target="_blank"
                   rel="noreferrer"
-                  className="font-medium text-[var(--brand)]"
+                  className="font-medium text-[var(--accent)]"
                 >
                   Chat with us
                 </a>
               </p>
+              <p>Hours: {site.hours}</p>
             </div>
           </div>
           <AppointmentForm />
@@ -428,19 +387,18 @@ export default function Home() {
           <div className="max-w-3xl">
             <p className="eyebrow">Contact</p>
             <h2 className="display text-[clamp(2rem,4vw,3.2rem)] text-[var(--brand-deep)]">
-              Get in Touch With B.E.S.T
+              Contact Information
             </h2>
             <p className="lead mt-4">
-              Have questions about physiotherapy, rehabilitation, home visits or
-              caretaker services? Our team is available to receive your
-              enquiries.
+              Have questions about physiotherapy, rehabilitation or home visits?
+              Reach out by phone, WhatsApp or the enquiry form.
             </p>
           </div>
 
           <div className="mt-10 grid gap-6 lg:grid-cols-[0.95fr_1.05fr]">
             <div className="space-y-6">
               <div className="panel rounded-[1.5rem] p-6">
-                <h3 className="font-semibold text-[var(--brand-deep)]">Contact Information</h3>
+                <h3 className="font-semibold text-[var(--brand-deep)]">Clinic Details</h3>
                 <ul className="mt-4 space-y-3 text-[var(--ink-soft)]">
                   <li>
                     Mobile:{" "}
@@ -455,7 +413,9 @@ export default function Home() {
                     </a>
                   </li>
                   <li>Address: {site.location}</li>
+                  <li>Hours: {site.hours}</li>
                 </ul>
+                <p className="mt-3 text-xs text-[var(--ink-soft)]">{site.hoursNote}</p>
                 <div className="mt-6 flex flex-wrap gap-3">
                   <a href={site.phoneHref} className="btn btn-accent">
                     Call Now
@@ -469,21 +429,9 @@ export default function Home() {
                     WhatsApp Us
                   </a>
                   <Link href="/contact-us/" className="btn btn-primary">
-                    Send an Enquiry
+                    Full Contact Page
                   </Link>
                 </div>
-              </div>
-
-              <div className="panel rounded-[1.5rem] p-6">
-                <h3 className="font-semibold text-[var(--brand-deep)]">Business Hours</h3>
-                <p className="mt-3 text-sm leading-relaxed text-[var(--ink-soft)]">
-                  Monday – Saturday: 9:00 AM – 7:00 PM
-                  <br />
-                  Sunday: By appointment
-                </p>
-                <p className="mt-3 text-xs text-[var(--ink-soft)]">
-                  Hours may vary for home visits. Please confirm while booking.
-                </p>
               </div>
 
               <EnquiryForm title="Contact Enquiry" subject="B.E.S.T Contact Enquiry" />
@@ -507,21 +455,6 @@ export default function Home() {
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                 />
-              </div>
-              <div className="panel rounded-[1.5rem] p-6">
-                <h3 className="font-semibold text-[var(--brand-deep)]">Google Reviews</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[var(--ink-soft)]">
-                  After your visit, share your experience on Google Reviews to
-                  help other families find trusted physiotherapy care in Raipur.
-                </p>
-                <a
-                  href="https://www.google.com/maps/search/?api=1&query=BEST+Physiotherapy+Raipur"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn btn-secondary mt-5"
-                >
-                  Find Us on Google
-                </a>
               </div>
             </div>
           </div>

@@ -1,24 +1,38 @@
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
+const whatsappMessage =
+  "Hello B.E.S.T Physiotherapy, I want to book a physiotherapy appointment.";
+
 export const site = {
-  name: "B.E.S.T Physiotherapy and Rehabilitation Center",
+  name: "B.E.S.T Physiotherapy & Rehabilitation Center",
   shortName: "B.E.S.T",
   legalName: "B.E.S.T Physio Private Limited",
   tagline: "Better Movement. Better Recovery. Better Life.",
+  headline: "B.E.S.T Physiotherapy & Rehabilitation Center",
+  subheadline:
+    "Professional Physiotherapy, Rehabilitation & Home Visit Services in Raipur.",
   phone: "+91 9685829855",
   phoneHref: "tel:+919685829855",
   whatsapp: "919685829855",
-  whatsappHref: "https://wa.me/919685829855",
+  whatsappMessage,
+  whatsappBase: "https://wa.me/919685829855",
+  whatsappHref: `https://wa.me/919685829855?text=${encodeURIComponent(whatsappMessage)}`,
   email: "bhuneshwarpatel1998@gmail.com",
   emailHref: "mailto:bhuneshwarpatel1998@gmail.com",
   location: "Raipur, Chhattisgarh, India",
+  hours: "Monday to Sunday, 8:00 AM – 9:00 PM",
+  hoursNote: "Subject to actual availability. Home-visit timings may vary.",
   logo: `${basePath}/logo.jpg`,
   founder: {
     name: "Dr. Bhuneshwar Patel",
     qualification: "Master of Physiotherapy (MPT)",
+    role: "Founder & Physiotherapist",
+    bio: "Dr. Bhuneshwar Patel leads physiotherapy and rehabilitation care at B.E.S.T, supporting patients with assessment-based treatment planning across clinic and home-visit services in Raipur.",
   },
   mapsEmbed:
     "https://www.google.com/maps?q=Raipur,+Chhattisgarh,+India&output=embed",
+  googleReviews:
+    "https://www.google.com/maps/search/?api=1&query=BEST+Physiotherapy+Raipur",
 };
 
 export { servicePages as physioServicePages } from "./services";
@@ -41,6 +55,39 @@ export const physioServices = [
   { label: "Home Visit Physiotherapy", href: "/services/home-visit-physiotherapy" },
 ] as const;
 
+export const featuredServices = [
+  {
+    label: "Stroke & Paralysis Rehabilitation",
+    href: "/services/stroke-paralysis-rehabilitation",
+    text: "Structured rehabilitation support for mobility, balance and daily function after stroke or paralysis.",
+  },
+  {
+    label: "Back & Neck Pain",
+    href: "/services/back-pain-sciatica-treatment",
+    text: "Physiotherapy for back pain, sciatica and cervical discomfort that affect work and daily life.",
+  },
+  {
+    label: "Knee & Joint Care",
+    href: "/services/knee-pain-arthritis-management",
+    text: "Support for arthritis, joint stiffness and movement difficulties in knees and surrounding joints.",
+  },
+  {
+    label: "Neurological Rehabilitation",
+    href: "/services/neurological-rehabilitation",
+    text: "Care for neurological conditions affecting strength, coordination, walking and independence.",
+  },
+  {
+    label: "Post TKR Rehabilitation",
+    href: "/services/tkr-rehabilitation",
+    text: "Guided recovery after total knee replacement to rebuild strength, flexibility and confidence.",
+  },
+  {
+    label: "Home Visit Physiotherapy",
+    href: "/home-physiotherapy/",
+    text: "Professional physiotherapy at home for patients who find clinic visits difficult.",
+  },
+] as const;
+
 export const homeVisitServices = [
   "Neurological Rehabilitation",
   "Post-Surgical Rehabilitation",
@@ -60,27 +107,45 @@ export const partnershipServices = [
 export const whyChoose = [
   {
     title: "Individual Attention",
-    text: "Care approaches based on individual conditions and requirements.",
-  },
-  {
-    title: "Multiple Rehabilitation Services",
-    text: "Support for neurological, orthopedic, pediatric and geriatric conditions.",
+    text: "Care approaches based on individual conditions and rehabilitation goals.",
   },
   {
     title: "Clinic & Home Visit Options",
-    text: "Enquiry options for both clinic appointments and home physiotherapy.",
+    text: "Book clinic appointments or request home physiotherapy across Raipur service areas.",
   },
   {
-    title: "Patient-Centered Approach",
-    text: "Understanding patient needs and rehabilitation goals.",
+    title: "Wide Treatment Range",
+    text: "Support for neurological, orthopaedic, paediatric, post-surgical and geriatric needs.",
   },
   {
-    title: "Professional Network",
-    text: "Connecting physiotherapists and healthcare institutions.",
+    title: "Patient-Centered Care",
+    text: "Clear assessment, suitable treatment planning and consistent follow-up support.",
   },
   {
-    title: "Accessible Enquiry Support",
-    text: "Easy booking through phone, WhatsApp and website forms.",
+    title: "Easy Booking",
+    text: "Enquire by phone, WhatsApp or online forms for faster appointment coordination.",
+  },
+  {
+    title: "Trusted Local Care",
+    text: "Physiotherapy and rehabilitation services focused on families and patients in Raipur.",
+  },
+] as const;
+
+export const testimonials = [
+  {
+    quote:
+      "The home visit physiotherapy made recovery manageable when travelling to the clinic was difficult.",
+    attribution: "Home-visit patient, Raipur",
+  },
+  {
+    quote:
+      "Clear guidance and consistent sessions helped improve mobility and confidence day by day.",
+    attribution: "Rehabilitation patient, Raipur",
+  },
+  {
+    quote:
+      "Professional care, timely communication and practical exercises that fit our family routine.",
+    attribution: "Family caregiver, Raipur",
   },
 ] as const;
 
@@ -89,6 +154,10 @@ export const images = {
   about: "https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1600&q=80",
   homeVisit:
     "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1600&q=80",
+  clinic:
+    "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1600&q=80",
+  founder:
+    "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=1200&q=80",
   caretaker:
     "https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=1600&q=80",
   network:

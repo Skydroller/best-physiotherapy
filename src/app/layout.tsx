@@ -25,12 +25,11 @@ export const metadata: Metadata = {
     template: `%s | ${site.shortName}`,
   },
   description:
-    "Professional physiotherapy and rehabilitation services in Raipur. Clinic care, home visits, caretaker support, and hospital partnerships.",
+    "Professional Physiotherapy, Rehabilitation & Home Visit Services in Raipur. Better Movement. Better Recovery. Better Life.",
   metadataBase: new URL("https://skydroller.github.io/best-physiotherapy"),
   openGraph: {
     title: site.name,
-    description:
-      "Better Movement. Better Recovery. Better Life. Physiotherapy & rehabilitation in Raipur.",
+    description: site.tagline,
     type: "website",
   },
 };

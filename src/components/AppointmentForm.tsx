@@ -41,7 +41,7 @@ export default function AppointmentForm() {
       .filter(Boolean)
       .join("\n");
 
-    window.open(`${site.whatsappHref}?text=${encodeURIComponent(text)}`, "_blank");
+    window.open(`${site.whatsappBase}?text=${encodeURIComponent(text)}`, "_blank");
     setStatus("sent");
     event.currentTarget.reset();
   };

@@ -49,8 +49,8 @@ export default function Header() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         scrolled || open
-          ? "border-b border-[var(--line)] bg-white/95 shadow-[0_8px_28px_rgba(20,32,20,0.08)] backdrop-blur-xl"
-          : "border-b border-white/15 bg-[rgba(0,74,0,0.78)] backdrop-blur-md"
+          ? "border-b border-[var(--line)] bg-white/95 shadow-[0_8px_28px_rgba(28,28,30,0.08)] backdrop-blur-xl"
+          : "border-b border-white/15 bg-[rgba(22,22,24,0.86)] backdrop-blur-md"
       }`}
     >
       <div className="container flex items-center justify-between gap-3 py-2.5 md:py-3">
@@ -82,7 +82,7 @@ export default function Header() {
           >
             <Link
               href="/services"
-              className="block rounded-xl px-3 py-2 text-sm font-semibold text-[var(--brand)] transition hover:bg-[rgba(0,104,0,0.08)]"
+              className="block rounded-xl px-3 py-2 text-sm font-semibold text-[var(--accent)] transition hover:bg-[rgba(230,0,0,0.06)]"
               onClick={closeAll}
             >
               View All Services
@@ -91,7 +91,7 @@ export default function Header() {
               <Link
                 key={service.href}
                 href={service.href}
-                className="block rounded-xl px-3 py-2 text-sm text-[var(--ink-soft)] transition hover:bg-[rgba(0,104,0,0.08)] hover:text-[var(--brand-deep)]"
+                className="block rounded-xl px-3 py-2 text-sm text-[var(--ink-soft)] transition hover:bg-[rgba(28,28,30,0.05)] hover:text-[var(--brand-deep)]"
                 onClick={closeAll}
               >
                 {service.label}
@@ -109,7 +109,7 @@ export default function Header() {
               <Link
                 key={item.label}
                 href={item.href}
-                className="block rounded-xl px-3 py-2 text-sm text-[var(--ink-soft)] transition hover:bg-[rgba(0,104,0,0.08)] hover:text-[var(--brand-deep)]"
+                className="block rounded-xl px-3 py-2 text-sm text-[var(--ink-soft)] transition hover:bg-[rgba(28,28,30,0.05)] hover:text-[var(--brand-deep)]"
                 onClick={closeAll}
               >
                 {item.label}
@@ -172,7 +172,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <div className="max-h-[calc(100vh-4.75rem)] overflow-y-auto border-t border-[var(--line)] bg-[rgba(247,251,249,0.98)] xl:hidden">
+        <div className="max-h-[calc(100vh-4.75rem)] overflow-y-auto border-t border-[var(--line)] bg-white/98 xl:hidden">
           <div className="container flex flex-col gap-1 py-4">
             {primaryLinks.map((link) => (
               <MobileLink key={link.href} href={link.href} onClick={closeAll}>
@@ -192,7 +192,7 @@ export default function Header() {
               <div className="mb-2 ml-2 border-l border-[var(--line)] pl-3">
                 <Link
                   href="/services"
-                  className="block py-2 text-sm font-semibold text-[var(--brand)]"
+                  className="block py-2 text-sm font-semibold text-[var(--accent)]"
                   onClick={closeAll}
                 >
                   View All Services
@@ -255,7 +255,7 @@ function NavLink({
       className={`rounded-full px-3 py-2 text-sm font-medium transition ${
         light
           ? "text-white/85 hover:bg-white/10 hover:text-white"
-          : "text-[var(--ink-soft)] hover:bg-[rgba(0,104,0,0.08)] hover:text-[var(--ink)]"
+          : "text-[var(--ink-soft)] hover:bg-[rgba(28,28,30,0.05)] hover:text-[var(--ink)]"
       }`}
     >
       {children}
@@ -287,7 +287,7 @@ function Dropdown({
         className={`inline-flex items-center gap-1 rounded-full px-3 py-2 text-sm font-medium transition ${
           light
             ? "text-white/85 hover:bg-white/10 hover:text-white"
-            : "text-[var(--ink-soft)] hover:bg-[rgba(0,104,0,0.08)] hover:text-[var(--ink)]"
+            : "text-[var(--ink-soft)] hover:bg-[rgba(28,28,30,0.05)] hover:text-[var(--ink)]"
         }`}
         aria-expanded={open}
       >

@@ -127,13 +127,9 @@ export default function ContactUsPage() {
             <div className="panel rounded-[1.5rem] p-6">
               <h3 className="font-semibold text-[var(--brand-deep)]">Business Hours</h3>
               <p className="mt-3 text-sm leading-relaxed text-[var(--ink-soft)]">
-                Monday – Saturday: 9:00 AM – 7:00 PM
-                <br />
-                Sunday: By appointment
+                {site.hours}
               </p>
-              <p className="mt-3 text-xs text-[var(--ink-soft)]">
-                Hours may vary for home visits. Please confirm while booking.
-              </p>
+              <p className="mt-3 text-xs text-[var(--ink-soft)]">{site.hoursNote}</p>
             </div>
 
             <div className="panel rounded-[1.5rem] p-6">

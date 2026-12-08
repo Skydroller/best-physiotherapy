@@ -97,7 +97,7 @@ export default function EnquiryForm({
       .filter(Boolean)
       .join("\n");
 
-    window.open(`${site.whatsappHref}?text=${encodeURIComponent(text)}`, "_blank");
+    window.open(`${site.whatsappBase}?text=${encodeURIComponent(text)}`, "_blank");
     setSent(true);
     event.currentTarget.reset();
   };
