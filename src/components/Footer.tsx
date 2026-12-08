@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { physioServices, site } from "@/lib/site";
 
@@ -28,11 +29,17 @@ export default function Footer() {
     <footer className="border-t border-[var(--line)] bg-[var(--brand-deep)] text-white">
       <div className="container grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
         <div className="lg:col-span-1">
-          <div className="display text-3xl">{site.shortName}</div>
-          <p className="mt-2 text-sm font-medium text-white/75">
-            Physiotherapy and Rehabilitation Center
-          </p>
-          <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/70">
+          <div className="inline-flex rounded-xl bg-white px-3 py-2">
+            <Image
+              src={site.logo}
+              alt={`${site.legalName} logo`}
+              width={200}
+              height={100}
+              className="h-14 w-auto object-contain"
+            />
+          </div>
+          <p className="mt-3 text-sm font-medium text-white/80">{site.legalName}</p>
+          <p className="mt-3 max-w-sm text-sm leading-relaxed text-white/70">
             Supporting better movement, improved mobility and accessible
             rehabilitation care through clinic and home-visit physiotherapy
             services in Raipur.

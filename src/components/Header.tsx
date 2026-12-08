@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { physioServices, site } from "@/lib/site";
@@ -49,26 +50,22 @@ export default function Header() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         scrolled || open
-          ? "border-b border-[var(--line)] bg-[rgba(247,251,249,0.96)] shadow-[0_8px_28px_rgba(20,36,33,0.08)] backdrop-blur-xl"
-          : "border-b border-white/15 bg-[rgba(10,63,57,0.72)] backdrop-blur-md"
+          ? "border-b border-[var(--line)] bg-white/95 shadow-[0_8px_28px_rgba(20,32,20,0.08)] backdrop-blur-xl"
+          : "border-b border-white/15 bg-[rgba(0,74,0,0.78)] backdrop-blur-md"
       }`}
     >
-      <div className="container flex items-center justify-between gap-3 py-3 md:py-3.5">
+      <div className="container flex items-center justify-between gap-3 py-2.5 md:py-3">
         <Link href="/" className="group shrink-0" onClick={closeAll}>
-          <div
-            className={`display text-[1.4rem] leading-none md:text-[1.55rem] ${
-              scrolled || open ? "text-[var(--brand-deep)]" : "text-white"
-            }`}
-          >
-            {site.shortName}
-          </div>
-          <div
-            className={`mt-1 text-[0.68rem] font-medium tracking-[0.04em] md:text-[0.72rem] ${
-              scrolled || open ? "text-[var(--ink-soft)]" : "text-white/75"
-            }`}
-          >
-            Physiotherapy & Rehabilitation
-          </div>
+          <span className="inline-flex items-center rounded-xl bg-white px-2 py-1 shadow-sm">
+            <Image
+              src={site.logo}
+              alt={`${site.shortName} Physio Private Limited logo`}
+              width={220}
+              height={110}
+              priority
+              className="h-11 w-auto object-contain md:h-14"
+            />
+          </span>
         </Link>
 
         <nav className="hidden items-center gap-0.5 xl:flex">
@@ -86,7 +83,7 @@ export default function Header() {
           >
             <Link
               href="/services"
-              className="block rounded-xl px-3 py-2 text-sm font-semibold text-[var(--brand)] transition hover:bg-[rgba(15,92,82,0.08)]"
+              className="block rounded-xl px-3 py-2 text-sm font-semibold text-[var(--brand)] transition hover:bg-[rgba(0,104,0,0.08)]"
               onClick={closeAll}
             >
               View All Services
@@ -95,7 +92,7 @@ export default function Header() {
               <Link
                 key={service.href}
                 href={service.href}
-                className="block rounded-xl px-3 py-2 text-sm text-[var(--ink-soft)] transition hover:bg-[rgba(15,92,82,0.08)] hover:text-[var(--brand-deep)]"
+                className="block rounded-xl px-3 py-2 text-sm text-[var(--ink-soft)] transition hover:bg-[rgba(0,104,0,0.08)] hover:text-[var(--brand-deep)]"
                 onClick={closeAll}
               >
                 {service.label}
@@ -113,7 +110,7 @@ export default function Header() {
               <Link
                 key={item.label}
                 href={item.href}
-                className="block rounded-xl px-3 py-2 text-sm text-[var(--ink-soft)] transition hover:bg-[rgba(15,92,82,0.08)] hover:text-[var(--brand-deep)]"
+                className="block rounded-xl px-3 py-2 text-sm text-[var(--ink-soft)] transition hover:bg-[rgba(0,104,0,0.08)] hover:text-[var(--brand-deep)]"
                 onClick={closeAll}
               >
                 {item.label}
@@ -259,7 +256,7 @@ function NavLink({
       className={`rounded-full px-3 py-2 text-sm font-medium transition ${
         light
           ? "text-white/85 hover:bg-white/10 hover:text-white"
-          : "text-[var(--ink-soft)] hover:bg-[rgba(15,92,82,0.08)] hover:text-[var(--ink)]"
+          : "text-[var(--ink-soft)] hover:bg-[rgba(0,104,0,0.08)] hover:text-[var(--ink)]"
       }`}
     >
       {children}
@@ -291,7 +288,7 @@ function Dropdown({
         className={`inline-flex items-center gap-1 rounded-full px-3 py-2 text-sm font-medium transition ${
           light
             ? "text-white/85 hover:bg-white/10 hover:text-white"
-            : "text-[var(--ink-soft)] hover:bg-[rgba(15,92,82,0.08)] hover:text-[var(--ink)]"
+            : "text-[var(--ink-soft)] hover:bg-[rgba(0,104,0,0.08)] hover:text-[var(--ink)]"
         }`}
         aria-expanded={open}
       >

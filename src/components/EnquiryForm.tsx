@@ -114,26 +114,26 @@ export default function EnquiryForm({
           name="name"
           required
           placeholder="Full name"
-          className="min-h-12 rounded-xl border border-[var(--line)] bg-white px-3 outline-none focus:border-[var(--brand-soft)]"
+          className="min-h-12 rounded-xl border border-[var(--line)] bg-white px-3 outline-none focus:border-[var(--accent)]"
         />
         <input
           name="mobile"
           required
           placeholder="Mobile number"
-          className="min-h-12 rounded-xl border border-[var(--line)] bg-white px-3 outline-none focus:border-[var(--brand-soft)]"
+          className="min-h-12 rounded-xl border border-[var(--line)] bg-white px-3 outline-none focus:border-[var(--accent)]"
         />
         <input
           name="email"
           type="email"
           placeholder="Email address (optional)"
-          className="min-h-12 rounded-xl border border-[var(--line)] bg-white px-3 outline-none focus:border-[var(--brand-soft)]"
+          className="min-h-12 rounded-xl border border-[var(--line)] bg-white px-3 outline-none focus:border-[var(--accent)]"
         />
         {settings?.showType ? (
           <select
             name="type"
             required
             defaultValue=""
-            className="min-h-12 rounded-xl border border-[var(--line)] bg-white px-3 outline-none focus:border-[var(--brand-soft)]"
+            className="min-h-12 rounded-xl border border-[var(--line)] bg-white px-3 outline-none focus:border-[var(--accent)]"
           >
             <option value="" disabled>
               Enquiry type

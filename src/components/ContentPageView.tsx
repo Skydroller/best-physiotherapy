@@ -125,7 +125,7 @@ function Block({ block }: { block: ContentBlock }) {
       );
     case "note":
       return (
-        <p className="rounded-2xl border border-dashed border-[rgba(15,92,82,0.28)] bg-[rgba(15,92,82,0.05)] px-4 py-3 text-sm leading-relaxed text-[var(--ink-soft)]">
+        <p className="rounded-2xl border border-dashed border-[rgba(0,104,0,0.28)] bg-[rgba(0,104,0,0.05)] px-4 py-3 text-sm leading-relaxed text-[var(--ink-soft)]">
           {block.text}
         </p>
       );
@@ -163,11 +163,11 @@ export default function ContentPageView({ page }: { page: ContentPage }) {
             className="object-cover"
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(10,63,57,0.88)_0%,rgba(10,63,57,0.62)_55%,rgba(10,63,57,0.4)_100%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(0,74,0,0.88)_0%,rgba(0,74,0,0.62)_55%,rgba(0,74,0,0.4)_100%)]" />
         </div>
         <div className="container relative py-16 md:py-20">
           {page.banner.eyebrow && (
-            <p className="text-sm font-semibold tracking-[0.18em] text-[#d7efe9] uppercase">
+            <p className="text-sm font-semibold tracking-[0.18em] text-[#d9f0d9] uppercase">
               {page.banner.eyebrow}
             </p>
           )}

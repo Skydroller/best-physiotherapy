@@ -1,6 +1,7 @@
 export const site = {
   name: "B.E.S.T Physiotherapy and Rehabilitation Center",
   shortName: "B.E.S.T",
+  legalName: "B.E.S.T Physio Private Limited",
   tagline: "Better Movement. Better Recovery. Better Life.",
   phone: "+91 9685829855",
   phoneHref: "tel:+919685829855",
@@ -9,6 +10,7 @@ export const site = {
   email: "bhuneshwarpatel1998@gmail.com",
   emailHref: "mailto:bhuneshwarpatel1998@gmail.com",
   location: "Raipur, Chhattisgarh, India",
+  logo: "/logo.jpg",
   mapsEmbed:
     "https://www.google.com/maps?q=Raipur,+Chhattisgarh,+India&output=embed",
 };

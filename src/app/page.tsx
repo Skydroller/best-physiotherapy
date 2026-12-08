@@ -24,13 +24,13 @@ export default function Home() {
             className="hero-media object-cover"
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(10,63,57,0.82)_0%,rgba(10,63,57,0.55)_42%,rgba(10,63,57,0.28)_100%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(0,74,0,0.82)_0%,rgba(0,74,0,0.55)_42%,rgba(0,74,0,0.28)_100%)]" />
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(31,138,122,0.28),transparent_45%)]" />
         </div>
 
         <div className="container relative flex min-h-[100svh] flex-col justify-end pb-16 pt-28 md:justify-center md:pb-24 md:pt-32">
           <div className="max-w-3xl text-white">
-            <p className="reveal text-sm font-semibold tracking-[0.22em] uppercase text-[#d7efe9]">
+            <p className="reveal text-sm font-semibold tracking-[0.22em] uppercase text-[#d9f0d9]">
               {site.shortName} Physiotherapy
             </p>
             <h1 className="reveal reveal-delay-1 display mt-4 text-[clamp(2.6rem,8vw,5.4rem)] text-white">
@@ -159,7 +159,7 @@ export default function Home() {
               className="object-cover"
               sizes="100vw"
             />
-            <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(10,63,57,0.55),transparent)]" />
+            <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(0,74,0,0.55),transparent)]" />
           </div>
 
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -167,7 +167,7 @@ export default function Home() {
               <Link
                 key={service.href}
                 href={service.href}
-                className="rounded-2xl border border-[var(--line)] bg-[rgba(247,251,249,0.7)] px-4 py-4 text-[0.95rem] font-medium text-[var(--ink)] transition hover:-translate-y-0.5 hover:border-[rgba(15,92,82,0.28)] hover:bg-white hover:text-[var(--brand-deep)]"
+                className="rounded-2xl border border-[var(--line)] bg-[rgba(247,251,249,0.7)] px-4 py-4 text-[0.95rem] font-medium text-[var(--ink)] transition hover:-translate-y-0.5 hover:border-[rgba(0,104,0,0.28)] hover:bg-white hover:text-[var(--brand-deep)]"
               >
                 {service.label}
               </Link>

@@ -21,10 +21,10 @@ export default function ServicePageContent({ service }: { service: ServicePage }
             className="object-cover"
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(10,63,57,0.88)_0%,rgba(10,63,57,0.62)_50%,rgba(10,63,57,0.4)_100%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(0,74,0,0.88)_0%,rgba(0,74,0,0.62)_50%,rgba(0,74,0,0.4)_100%)]" />
         </div>
         <div className="container relative py-16 md:py-20">
-          <p className="text-sm font-semibold tracking-[0.18em] text-[#d7efe9] uppercase">
+          <p className="text-sm font-semibold tracking-[0.18em] text-[#d9f0d9] uppercase">
             Physiotherapy Service
           </p>
           <h1 className="display mt-4 max-w-4xl text-[clamp(2.2rem,5vw,4.2rem)] text-white">

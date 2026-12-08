@@ -14,9 +14,9 @@ export default function ServicesIndexPage() {
   return (
     <>
       <section className="relative overflow-hidden pt-28 md:pt-32">
-        <div className="absolute inset-0 bg-[linear-gradient(135deg,#0a3f39_0%,#0f5c52_45%,#1f8a7a_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(135deg,#004a00_0%,#006800_45%,#1a9222_100%)]" />
         <div className="container relative py-16 md:py-20">
-          <p className="text-sm font-semibold tracking-[0.18em] text-[#d7efe9] uppercase">
+          <p className="text-sm font-semibold tracking-[0.18em] text-[#d9f0d9] uppercase">
             Our Care
           </p>
           <h1 className="display mt-4 max-w-3xl text-[clamp(2.4rem,5vw,4.2rem)] text-white">
@@ -35,7 +35,7 @@ export default function ServicesIndexPage() {
             <Link
               key={service.slug}
               href={`/services/${service.slug}`}
-              className="group overflow-hidden rounded-[1.5rem] border border-[var(--line)] bg-[rgba(247,251,249,0.8)] transition hover:-translate-y-1 hover:border-[rgba(15,92,82,0.3)] hover:shadow-[0_16px_40px_rgba(20,36,33,0.08)]"
+              className="group overflow-hidden rounded-[1.5rem] border border-[var(--line)] bg-[rgba(247,251,249,0.8)] transition hover:-translate-y-1 hover:border-[rgba(0,104,0,0.3)] hover:shadow-[0_16px_40px_rgba(20,36,33,0.08)]"
             >
               <div className="relative h-44 overflow-hidden">
                 <Image
