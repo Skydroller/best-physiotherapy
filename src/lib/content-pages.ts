@@ -247,8 +247,7 @@ export const contentPages: ContentPage[] = [
         "Professional rehabilitation support to help you move better and improve everyday function.",
       description:
         "B.E.S.T Physiotherapy and Rehabilitation Center provides physiotherapy and rehabilitation services for individuals experiencing pain, injuries, movement limitations and recovery challenges. Our approach focuses on understanding each patient's condition and planning appropriate rehabilitation support based on their individual needs.",
-      image:
-        "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=80",
+      image: "/clinic/treatment-room.jpg",
       buttons: [
         { label: "Book an Appointment", href: "/#appointment", style: "primary" },
         { label: "Call Now", href: "tel:+919685829855", style: "accent" },
@@ -365,7 +364,7 @@ export const contentPages: ContentPage[] = [
           },
           {
             type: "note",
-            text: "Clinic street address, operating hours and exact location map can be updated once verified details are available.",
+            text: "Visit us at Sector 3, Jagriti Nagar, Devendra Nagar, Raipur, Chhattisgarh. Open Monday to Sunday, 8:00 AM – 9:00 PM, subject to availability.",
           },
         ],
       },
@@ -380,8 +379,7 @@ export const contentPages: ContentPage[] = [
       eyebrow: "About Us",
       heading: "About B.E.S.T Physiotherapy and Rehabilitation Center",
       subheading: "Supporting better movement, rehabilitation and everyday independence.",
-      image:
-        "https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1600&q=80",
+      image: "/clinic/consultation-desk.jpg",
       buttons: [
         { label: "Connect With Our Team", href: "/contact-us/", style: "primary" },
         { label: "Our Services", href: "/services/", style: "secondary" },
@@ -394,7 +392,7 @@ export const contentPages: ContentPage[] = [
           {
             type: "paragraphs",
             paragraphs: [
-              "B.E.S.T Physiotherapy and Rehabilitation Center is a physiotherapy and rehabilitation service based in Raipur, Chhattisgarh.",
+              "B.E.S.T Physiotherapy and Rehabilitation Center is a physiotherapy and rehabilitation service based at Sector 3, Jagriti Nagar, Devendra Nagar, Raipur, Chhattisgarh.",
               "Led by Dr. Bhuneshwar Patel, Master of Physiotherapy (MPT), we aim to support individuals experiencing pain, injuries, mobility challenges and recovery-related difficulties through appropriate physiotherapy and rehabilitation services.",
               "We understand that every patient's condition and recovery journey is different. Our approach focuses on understanding individual requirements and providing suitable rehabilitation guidance.",
             ],

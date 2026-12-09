@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import EnquiryForm from "@/components/EnquiryForm";
-import { site } from "@/lib/site";
+import { images, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact B.E.S.T Physiotherapy and Rehabilitation Center | Raipur",
@@ -41,18 +40,16 @@ export default function ContactUsPage() {
     <>
       <section className="relative overflow-hidden pt-28 md:pt-32">
         <div className="absolute inset-0">
-          <Image
-            src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1600&q=80"
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={images.consultation}
             alt="Contact B.E.S.T Physiotherapy"
-            fill
-            priority
-            className="object-cover"
-            sizes="100vw"
+            className="absolute inset-0 h-full w-full object-cover"
           />
-          <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(0,74,0,0.88)_0%,rgba(0,74,0,0.62)_55%,rgba(0,74,0,0.4)_100%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(22,22,24,0.88)_0%,rgba(22,22,24,0.62)_55%,rgba(22,22,24,0.4)_100%)]" />
         </div>
         <div className="container relative py-16 md:py-20">
-          <p className="text-sm font-semibold tracking-[0.18em] text-[#d9f0d9] uppercase">
+          <p className="text-sm font-semibold tracking-[0.18em] text-[#ffb3b3] uppercase">
             Contact Us
           </p>
           <h1 className="display mt-4 max-w-4xl text-[clamp(2.2rem,5vw,4rem)] text-white">
@@ -104,7 +101,7 @@ export default function ContactUsPage() {
                     {site.email}
                   </a>
                 </li>
-                <li>Location: {site.location}</li>
+                <li>Address: {site.location}</li>
               </ul>
               <div className="mt-6 flex flex-wrap gap-3">
                 <a href={site.phoneHref} className="btn btn-accent">
@@ -118,9 +115,14 @@ export default function ContactUsPage() {
                 >
                   WhatsApp Us
                 </a>
-                <Link href="/#appointment" className="btn btn-primary">
-                  Book Appointment
-                </Link>
+                <a
+                  href={site.googleMaps}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn btn-primary"
+                >
+                  Google Maps
+                </a>
               </div>
             </div>
 
@@ -170,10 +172,15 @@ export default function ContactUsPage() {
             <div className="overflow-hidden rounded-[1.5rem] border border-[var(--line)] bg-white">
               <div className="border-b border-[var(--line)] px-5 py-4">
                 <h2 className="font-semibold text-[var(--brand-deep)]">Visit Our Center</h2>
-                <p className="mt-1 text-sm text-[var(--ink-soft)]">
-                  We are based in Raipur, Chhattisgarh. Contact us to confirm the clinic address and
-                  plan your visit.
-                </p>
+                <p className="mt-1 text-sm text-[var(--ink-soft)]">{site.location}</p>
+                <a
+                  href={site.googleMaps}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-2 inline-flex text-sm font-semibold text-[var(--accent)]"
+                >
+                  Open Google Business Profile →
+                </a>
               </div>
               <iframe
                 title="B.E.S.T Physiotherapy location map"
@@ -182,6 +189,18 @@ export default function ContactUsPage() {
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               />
+            </div>
+
+            <div className="grid gap-3 sm:grid-cols-3">
+              {[images.clinic, images.equipment, images.consultation].map((src) => (
+                <div
+                  key={src}
+                  className="relative aspect-[3/4] overflow-hidden rounded-[1.25rem] border border-[var(--line)] bg-white"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={src} alt="B.E.S.T Physiotherapy clinic" className="h-full w-full object-cover" />
+                </div>
+              ))}
             </div>
           </div>
         </div>

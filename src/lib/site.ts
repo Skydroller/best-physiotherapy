@@ -19,7 +19,7 @@ export const site = {
   whatsappHref: `https://wa.me/919685829855?text=${encodeURIComponent(whatsappMessage)}`,
   email: "bhuneshwarpatel1998@gmail.com",
   emailHref: "mailto:bhuneshwarpatel1998@gmail.com",
-  location: "Raipur, Chhattisgarh, India",
+  location: "Sector 3, Jagriti Nagar, Devendra Nagar, Raipur, Chhattisgarh",
   hours: "Monday to Sunday, 8:00 AM – 9:00 PM",
   hoursNote: "Subject to actual availability. Home-visit timings may vary.",
   logo: `${basePath}/logo.jpg`,
@@ -31,9 +31,9 @@ export const site = {
     photo: `${basePath}/dr-bhuneshwar-patel.jpg`,
   },
   mapsEmbed:
-    "https://www.google.com/maps?q=Raipur,+Chhattisgarh,+India&output=embed",
-  googleReviews:
-    "https://www.google.com/maps/search/?api=1&query=BEST+Physiotherapy+Raipur",
+    "https://www.google.com/maps?q=B.E.S.T+Physiotherapy+and+rehabilitation+center+Sector+3+Jagriti+Nagar+Devendra+Nagar+Raipur&output=embed",
+  googleMaps: "https://share.google/5igrDu1e1G9dMaoMC",
+  googleReviews: "https://share.google/5igrDu1e1G9dMaoMC",
 };
 
 export { servicePages as physioServicePages } from "./services";
@@ -152,11 +152,12 @@ export const testimonials = [
 
 export const images = {
   hero: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=2400&q=80",
-  about: "https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1600&q=80",
+  about: `${basePath}/clinic/treatment-room.jpg`,
   homeVisit:
     "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1600&q=80",
-  clinic:
-    "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1600&q=80",
+  clinic: `${basePath}/clinic/treatment-room.jpg`,
+  consultation: `${basePath}/clinic/consultation-desk.jpg`,
+  equipment: `${basePath}/clinic/therapy-equipment.jpg`,
   founder: `${basePath}/dr-bhuneshwar-patel.jpg`,
   caretaker:
     "https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=1600&q=80",
@@ -164,8 +165,21 @@ export const images = {
     "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1600&q=80",
   hospital:
     "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=80",
-  contact:
-    "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1600&q=80",
-  service:
-    "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1200&q=80",
+  contact: `${basePath}/clinic/consultation-desk.jpg`,
+  service: `${basePath}/clinic/therapy-equipment.jpg`,
 };
+
+export const clinicPhotos = [
+  {
+    src: `${basePath}/clinic/treatment-room.jpg`,
+    alt: "B.E.S.T Physiotherapy treatment room with therapy beds and curtains",
+  },
+  {
+    src: `${basePath}/clinic/therapy-equipment.jpg`,
+    alt: "Physiotherapy electrotherapy equipment at B.E.S.T clinic",
+  },
+  {
+    src: `${basePath}/clinic/consultation-desk.jpg`,
+    alt: "Consultation desk at B.E.S.T Physiotherapy clinic in Raipur",
+  },
+] as const;

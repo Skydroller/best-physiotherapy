@@ -3,6 +3,7 @@ import Link from "next/link";
 import AppointmentForm from "@/components/AppointmentForm";
 import EnquiryForm from "@/components/EnquiryForm";
 import {
+  clinicPhotos,
   featuredServices,
   homeVisitServices,
   images,
@@ -90,13 +91,12 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="relative min-h-[420px] overflow-hidden rounded-[2rem]">
-            <Image
+          <div className="relative min-h-[420px] overflow-hidden rounded-[2rem] border border-[var(--line)] bg-white">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
               src={images.about}
-              alt="Rehabilitation session with guided support"
-              fill
-              className="object-cover"
-              sizes="(max-width: 1024px) 100vw, 48vw"
+              alt="B.E.S.T Physiotherapy treatment room in Raipur"
+              className="absolute inset-0 h-full w-full object-cover"
             />
           </div>
         </div>
@@ -118,12 +118,11 @@ export default function Home() {
           <div className="mt-10 grid gap-6 lg:grid-cols-2">
             <div className="panel overflow-hidden rounded-[1.75rem]">
               <div className="relative h-52">
-                <Image
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
                   src={images.clinic}
-                  alt="Clinic physiotherapy and mobility training"
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  alt="Clinic physiotherapy treatment room"
+                  className="absolute inset-0 h-full w-full object-cover"
                 />
               </div>
               <div className="p-6">
@@ -176,7 +175,50 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="services" className="section">
+      <section id="clinic-photos" className="section">
+        <div className="container">
+          <div className="max-w-3xl">
+            <p className="eyebrow">Our Clinic</p>
+            <h2 className="display text-[clamp(2rem,4vw,3.2rem)] text-[var(--brand-deep)]">
+              Inside B.E.S.T Physiotherapy
+            </h2>
+            <p className="lead mt-4">
+              A look at our treatment rooms, consultation space and therapy
+              equipment at Sector 3, Jagriti Nagar, Devendra Nagar, Raipur.
+            </p>
+          </div>
+          <div className="mt-10 grid gap-4 md:grid-cols-3">
+            {clinicPhotos.map((photo) => (
+              <div
+                key={photo.src}
+                className="relative aspect-[3/4] overflow-hidden rounded-[1.5rem] border border-[var(--line)] bg-white"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={photo.src}
+                  alt={photo.alt}
+                  className="h-full w-full object-cover"
+                />
+              </div>
+            ))}
+          </div>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <a
+              href={site.googleMaps}
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn-primary"
+            >
+              View on Google Maps
+            </a>
+            <Link href="/clinic-services/" className="btn btn-secondary">
+              Clinic Services
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" className="section-tight">
         <div className="container">
           <div className="max-w-3xl">
             <p className="eyebrow">Featured Treatments</p>
@@ -437,16 +479,27 @@ export default function Home() {
             </div>
 
             <div className="space-y-6">
-              <div className="relative min-h-[260px] overflow-hidden rounded-[1.5rem]">
-                <Image
+              <div className="relative min-h-[260px] overflow-hidden rounded-[1.5rem] border border-[var(--line)] bg-white">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
                   src={images.contact}
-                  alt="Healthcare reception and patient care setting"
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  alt="Consultation desk at B.E.S.T Physiotherapy"
+                  className="absolute inset-0 h-full w-full object-cover"
                 />
               </div>
               <div className="overflow-hidden rounded-[1.5rem] border border-[var(--line)] bg-white">
+                <div className="border-b border-[var(--line)] px-5 py-4">
+                  <h3 className="font-semibold text-[var(--brand-deep)]">Find Us on Google</h3>
+                  <p className="mt-1 text-sm text-[var(--ink-soft)]">{site.location}</p>
+                  <a
+                    href={site.googleMaps}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-3 inline-flex text-sm font-semibold text-[var(--accent)]"
+                  >
+                    Open Google Business Profile →
+                  </a>
+                </div>
                 <iframe
                   title="B.E.S.T Physiotherapy location map"
                   src={site.mapsEmbed}

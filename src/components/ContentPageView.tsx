@@ -167,19 +167,28 @@ export default function ContentPageView({ page }: { page: ContentPage }) {
     <>
       <section className="relative overflow-hidden pt-28 md:pt-32">
         <div className="absolute inset-0">
-          <Image
-            src={page.banner.image}
-            alt={page.banner.heading}
-            fill
-            priority
-            className="object-cover"
-            sizes="100vw"
-          />
-          <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(0,74,0,0.88)_0%,rgba(0,74,0,0.62)_55%,rgba(0,74,0,0.4)_100%)]" />
+          {page.banner.image.startsWith("http") ? (
+            <Image
+              src={page.banner.image}
+              alt={page.banner.heading}
+              fill
+              priority
+              className="object-cover"
+              sizes="100vw"
+            />
+          ) : (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}${page.banner.image}`}
+              alt={page.banner.heading}
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+          )}
+          <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(22,22,24,0.88)_0%,rgba(22,22,24,0.62)_55%,rgba(22,22,24,0.4)_100%)]" />
         </div>
         <div className="container relative py-16 md:py-20">
           {page.banner.eyebrow && (
-            <p className="text-sm font-semibold tracking-[0.18em] text-[#d9f0d9] uppercase">
+            <p className="text-sm font-semibold tracking-[0.18em] text-[#ffb3b3] uppercase">
               {page.banner.eyebrow}
             </p>
           )}
