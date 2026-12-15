@@ -45,7 +45,7 @@ export const physioServices = [
   { label: "Knee Pain & Arthritis Management", href: "/services/knee-pain-arthritis-management" },
   { label: "Parkinson's Rehabilitation", href: "/services/parkinsons-rehabilitation" },
   { label: "Cerebral Palsy Rehabilitation", href: "/services/cerebral-palsy-rehabilitation" },
-  { label: "Pediatric Physiotherapy", href: "/services/pediatric-physiotherapy" },
+  { label: "Paediatric Physiotherapy", href: "/services/pediatric-physiotherapy" },
   { label: "Total Knee Replacement (TKR) Rehabilitation", href: "/services/tkr-rehabilitation" },
   { label: "Hip Replacement Rehabilitation", href: "/services/hip-replacement-rehabilitation" },
   { label: "ACL & Sports Injury Rehabilitation", href: "/services/acl-sports-injury-rehabilitation" },

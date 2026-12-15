@@ -17,7 +17,7 @@ const quickLinks = [
 const footerServices = [
   { label: "Neurological Rehabilitation", href: "/services/neurological-rehabilitation/" },
   { label: "Stroke & Paralysis Rehabilitation", href: "/services/stroke-paralysis-rehabilitation/" },
-  { label: "Pediatric Physiotherapy", href: "/services/pediatric-physiotherapy/" },
+  { label: "Paediatric Physiotherapy", href: "/services/pediatric-physiotherapy/" },
   { label: "Geriatric Physiotherapy", href: "/services/geriatric-physiotherapy/" },
   { label: "Home Visit Physiotherapy", href: "/home-physiotherapy/" },
   { label: "TKR Rehabilitation", href: "/services/tkr-rehabilitation/" },

@@ -505,75 +505,95 @@ export const servicePages: ServicePage[] = [
   {
     "slug": "pediatric-physiotherapy",
     "order": 7,
-    "title": "Pediatric Physiotherapy",
-    "subtitle": "Supporting Little Steps Towards Better Movement.",
-    "seoTitle": "Pediatric Physiotherapy in Raipur | B.E.S.T Physiotherapy",
-    "metaDescription": "Looking for pediatric physiotherapy in Raipur? Enquire about rehabilitation support for children's movement, balance and motor development.",
+    "title": "Paediatric Physiotherapy & Rehabilitation",
+    "subtitle": "Helping children improve movement, independence and participation in daily activities.",
+    "seoTitle": "Paediatric Physiotherapy & Rehabilitation in Raipur | B.E.S.T",
+    "metaDescription": "Specialized child-friendly paediatric physiotherapy in Raipur for cerebral palsy, developmental delay, autism motor needs, Down syndrome and more. Clinic and home visit available.",
     "image": "https://images.unsplash.com/photo-1489710437720-ebb67ec84dd2?auto=format&fit=crop&w=1600&q=80",
-    "ctaLabel": "Book a Pediatric Physiotherapy Enquiry",
+    "ctaLabel": "Book Paediatric Physiotherapy",
     "intro": [
-      "Children develop movement and physical skills at different stages of life. Some children may experience developmental delays, muscle weakness, coordination difficulties or physical conditions that affect their movement.",
-      "B.E.S.T Physiotherapy and Rehabilitation Center provides physiotherapy enquiry and rehabilitation support for children with different movement-related needs."
+      "At B.E.S.T Physiotherapy & Rehabilitation Center, we provide specialized, child-friendly physiotherapy and rehabilitation services to support children's movement, motor development, balance, coordination, strength and functional independence.",
+      "Our goal is to help every child achieve their maximum developmental potential through individualized, goal-oriented rehabilitation and family-centered care.",
+      "Give your child the right rehabilitation support with clinic appointments, home-visit physiotherapy and WhatsApp booking."
     ],
     "sections": [
       {
-        "heading": "What Is Pediatric Physiotherapy?",
+        "heading": "About Our Paediatric Rehabilitation",
         "paragraphs": [
-          "Pediatric physiotherapy focuses on supporting children's physical development, movement, coordination and functional abilities.",
-          "It may be recommended for children experiencing developmental or neurological conditions and movement difficulties."
+          "Paediatric physiotherapy focuses on age-appropriate assessment and therapy that supports motor development, functional mobility and participation in everyday activities.",
+          "We work closely with parents and caregivers so progress continues beyond clinic sessions through guided home practice and education."
         ],
         "items": []
       },
       {
-        "heading": "Conditions That May Require Pediatric Physiotherapy",
-        "paragraphs": [],
-        "items": [
-          "Developmental motor delays.",
-          "Cerebral palsy.",
-          "Muscle weakness.",
-          "Balance and coordination difficulties.",
-          "Movement-related challenges.",
-          "Certain neurological and orthopedic conditions."
-        ]
-      },
-      {
-        "heading": "How Pediatric Physiotherapy Can Help",
+        "heading": "Conditions We Support",
         "paragraphs": [
-          "Depending on the child's needs, physiotherapy may support:"
+          "We provide paediatric physiotherapy support for a range of neurological, developmental and musculoskeletal conditions in children."
         ],
         "items": [
-          "Gross motor skill development.",
-          "Balance and coordination.",
-          "Muscle strength.",
-          "Flexibility and movement.",
-          "Posture and functional mobility.",
-          "Participation in everyday activities."
+          "Cerebral Palsy (CP)",
+          "Developmental Delay",
+          "Autism Spectrum Disorder (ASD) – Motor and functional rehabilitation",
+          "Down Syndrome",
+          "Spina Bifida",
+          "Muscular Dystrophy",
+          "Hypotonia (Low Muscle Tone)",
+          "High Risk Infants – Developmental follow-up",
+          "Gait Abnormalities",
+          "Neurological and Musculoskeletal Disorders in Children"
         ]
       },
       {
-        "heading": "Our Approach",
-        "paragraphs": [],
+        "heading": "Our Paediatric Physiotherapy Services",
+        "paragraphs": [
+          "Therapy plans are individualized after assessment and may include the following paediatric rehabilitation approaches."
+        ],
         "items": [
-          "Understanding the child's developmental needs.",
-          "Individual movement assessment.",
-          "Age-appropriate therapeutic exercises.",
-          "Functional movement activities.",
-          "Parent and caregiver guidance."
+          "Early Intervention Physiotherapy",
+          "Neurodevelopmental Therapy (NDT)",
+          "Trunk Control Training",
+          "Balance and Coordination Training",
+          "Gross Motor Development Training",
+          "Fine Motor Functional Training",
+          "Gait Training and Walking Rehabilitation",
+          "Muscle Strengthening Exercises",
+          "Postural Correction",
+          "Functional Mobility Training",
+          "Parent and Caregiver Education",
+          "Home-Based Paediatric Physiotherapy"
+        ]
+      },
+      {
+        "heading": "Why Choose B.E.S.T?",
+        "paragraphs": [
+          "Helping children improve their movement, independence and participation in daily activities."
+        ],
+        "items": [
+          "Individualized treatment plans",
+          "Child-friendly rehabilitation approach",
+          "Goal-oriented therapy",
+          "Parent involvement and education",
+          "Regular progress assessment",
+          "Clinic and home visit facilities"
         ]
       }
     ],
     "faqs": [
       {
         "question": "When should a child receive physiotherapy?",
-        "answer": "A child may benefit from assessment when developmental or movement concerns are identified by parents or healthcare professionals."
+        "answer": "A child may benefit from assessment when developmental, motor or movement concerns are identified by parents, caregivers or healthcare professionals."
       },
       {
-        "question": "Is pediatric physiotherapy different from adult physiotherapy?",
-        "answer": "Yes. Pediatric physiotherapy considers a child's age, developmental stage, abilities and individual requirements."
+        "question": "Is paediatric physiotherapy different from adult physiotherapy?",
+        "answer": "Yes. Paediatric physiotherapy considers a child's age, developmental stage, abilities and family-centered goals."
+      },
+      {
+        "question": "Do you offer home-based paediatric physiotherapy?",
+        "answer": "Yes. Families can enquire about home-visit paediatric physiotherapy in Raipur, subject to location and therapist availability."
       },
       {
         "question": "Can parents be involved in therapy?",
-        "answer": "Yes. Parent participation and appropriate home activities may support the child's rehabilitation."
+        "answer": "Yes. Parent and caregiver education is an important part of our paediatric rehabilitation approach."
       }
     ]
   },

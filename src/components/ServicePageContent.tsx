@@ -21,10 +21,10 @@ export default function ServicePageContent({ service }: { service: ServicePage }
             className="object-cover"
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(0,74,0,0.88)_0%,rgba(0,74,0,0.62)_50%,rgba(0,74,0,0.4)_100%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(22,22,24,0.88)_0%,rgba(22,22,24,0.62)_50%,rgba(22,22,24,0.4)_100%)]" />
         </div>
         <div className="container relative py-16 md:py-20">
-          <p className="text-sm font-semibold tracking-[0.18em] text-[#d9f0d9] uppercase">
+          <p className="text-sm font-semibold tracking-[0.18em] text-[#ffb3b3] uppercase">
             Physiotherapy Service
           </p>
           <h1 className="display mt-4 max-w-4xl text-[clamp(2.2rem,5vw,4.2rem)] text-white">
@@ -116,25 +116,24 @@ export default function ServicePageContent({ service }: { service: ServicePage }
 
           <aside className="space-y-5 lg:sticky lg:top-28 lg:self-start">
             <div id="book" className="panel rounded-[1.5rem] p-6">
-              <h3 className="display text-2xl text-[var(--brand-deep)]">Need Physiotherapy Support?</h3>
+              <h3 className="display text-2xl text-[var(--brand-deep)]">Book an Appointment</h3>
               <p className="mt-3 text-sm leading-relaxed text-[var(--ink-soft)]">
-                Take the first step towards better movement and improved physical function. We welcome
-                enquiries for clinic appointments and home-visit physiotherapy in Raipur.
+                Clinic Appointment | Home Visit Physiotherapy. WhatsApp booking available.
               </p>
               <div className="mt-5 grid gap-2">
                 <Link href="/#appointment" className="btn btn-primary w-full">
-                  Book an Appointment
+                  Clinic Appointment
+                </Link>
+                <Link href="/home-physiotherapy/" className="btn btn-secondary w-full">
+                  Home Visit Physiotherapy
                 </Link>
                 <a
                   href={site.whatsappHref}
                   target="_blank"
                   rel="noreferrer"
-                  className="btn btn-secondary w-full"
+                  className="btn btn-accent w-full"
                 >
-                  WhatsApp Us
-                </a>
-                <a href={site.phoneHref} className="btn btn-accent w-full">
-                  Call Now – {site.phone}
+                  WhatsApp Booking
                 </a>
               </div>
               <div className="mt-5 border-t border-[var(--line)] pt-4 text-sm text-[var(--ink-soft)]">
